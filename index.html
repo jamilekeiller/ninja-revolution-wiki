@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ninja Revolution Wiki — ninjas, itens, eventos e tier list</title>
+  <meta name="description" content="Wiki de fãs de Ninja Revolution: ninjas, itens, equipamentos, sistemas, eventos, calendário, tier list e times.">
+  <meta name="theme-color" content="#080809">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ninja Revolution Wiki">
+  <meta property="og:title" content="Ninja Revolution Wiki — ninjas, itens, eventos e tier list">
+  <meta property="og:description" content="Wiki de fãs de Ninja Revolution: ninjas, itens, equipamentos, sistemas, eventos, calendário, tier list e times.">
+  <meta property="og:image" content="http://45.40.99.65/assets/images/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/images/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="assets/images/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="data/wiki-data.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body data-page="home">
+
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="btn btn-ghost btn-icon menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      <a class="brand" href="index.html" aria-label="Ninja Revolution Wiki — início">
+        <img src="assets/images/logo-sm.svg" alt="" width="32" height="32">
+        <span>Ninja Revolution<small>Wiki · <span data-version>v1.1.3</span></small></span>
+      </a>
+      <nav class="top-nav" aria-label="Seções principais">
+        <ul><li><a href="pages/ninjas.html">Ninjas</a></li><li><a href="pages/itens.html">Itens</a></li><li><a href="pages/equipamentos.html">Equipamentos</a></li><li><a href="pages/eventos.html">Eventos</a></li><li><a href="pages/tier-list.html">Tier list</a></li><li><a href="pages/times.html">Times</a></li>
+          <li><button type="button" class="top-nav-more" data-dropdown="hover" aria-controls="more-menu">Mais <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            <div class="dropdown-menu" id="more-menu" role="menu" aria-label="Mais seções"><a class="dropdown-item" role="menuitem" href="pages/sistemas.html"><i class="fa-solid fa-gears" aria-hidden="true"></i>Sistemas</a><a class="dropdown-item" role="menuitem" href="pages/calendario.html"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i>Calendário</a><a class="dropdown-item" role="menuitem" href="pages/duvidas.html"><i class="fa-solid fa-circle-question" aria-hidden="true"></i>Dúvidas</a><a class="dropdown-item" role="menuitem" href="pages/links.html"><i class="fa-solid fa-link" aria-hidden="true"></i>Links</a></div></li>
+        </ul>
+      </nav>
+      <div class="header-search search-box" data-search="global" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <label for="global-search" class="sr-only">Buscar na wiki</label>
+        <input id="global-search" class="input" type="search" placeholder="Buscar…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="global-search-results">
+        <kbd aria-hidden="true">/</kbd>
+        <div class="search-results" id="global-search-results" role="listbox" aria-label="Resultados da busca" hidden></div>
+        <span class="sr-only sr-status" aria-live="polite"></span>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-icon" href="https://discord.gg/THx8QpXSWb" target="_blank" rel="noopener noreferrer" aria-label="Discord (abre em nova aba)"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Menu lateral">
+      <p class="sidebar-label">Wiki</p><ul class="sidebar-nav">
+      <li><a href="index.html" aria-current="page"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="label-text">Início</span></a></li>
+      <li><a href="pages/ninjas.html"><i class="fa-solid fa-user-ninja" aria-hidden="true"></i><span class="label-text">Ninjas</span></a></li>
+      <li><a href="pages/itens.html"><i class="fa-solid fa-flask" aria-hidden="true"></i><span class="label-text">Itens</span></a></li>
+      <li><a href="pages/equipamentos.html"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span class="label-text">Equipamentos</span></a></li>
+      <li><a href="pages/sistemas.html"><i class="fa-solid fa-gears" aria-hidden="true"></i><span class="label-text">Sistemas</span></a></li>
+      </ul>
+      <p class="sidebar-label">Ao vivo</p><ul class="sidebar-nav">
+      <li><a href="pages/eventos.html"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span class="label-text">Eventos</span></a></li>
+      <li><a href="pages/calendario.html"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><span class="label-text">Calendário</span></a></li>
+      </ul>
+      <p class="sidebar-label">Guias</p><ul class="sidebar-nav">
+      <li><a href="pages/tier-list.html"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i><span class="label-text">Tier list</span></a></li>
+      <li><a href="pages/times.html"><i class="fa-solid fa-people-group" aria-hidden="true"></i><span class="label-text">Times recomendados</span></a></li>
+      <li><a href="pages/duvidas.html"><i class="fa-solid fa-circle-question" aria-hidden="true"></i><span class="label-text">Dúvidas</span></a></li>
+      </ul>
+      <p class="sidebar-label">Comunidade</p><ul class="sidebar-nav">
+      <li><a href="pages/links.html"><i class="fa-solid fa-link" aria-hidden="true"></i><span class="label-text">Links</span></a></li>
+      </ul>
+      </aside>
+    <div class="sidebar-overlay" aria-hidden="true"></div>
+    <main id="main" class="content" tabindex="-1">
+      <noscript><p class="notice">Esta wiki precisa de JavaScript para carregar os dados.</p></noscript>
+      <div id="page-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Tudo sobre <span>Ninja Revolution</span> em um só lugar</h1>
+          <p class="lead">Conheça a <strong>Ninja Revolution Wiki</strong>: ninjas, itens, sistemas e eventos, com tier list, times recomendados e calendário sempre atualizados.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="pages/ninjas.html"><i class="fa-solid fa-user-ninja" aria-hidden="true"></i> Ver ninjas</a>
+            <a class="btn btn-hero" href="pages/eventos.html"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Eventos</a>
+            <a class="btn btn-hero" href="pages/tier-list.html"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i> Tier list</a>
+            <a class="btn btn-hero btn-icon" href="https://discord.gg/THx8QpXSWb" target="_blank" rel="noopener noreferrer" aria-label="Discord (abre em nova aba)"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-search search-box" data-search="hero" role="search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <label for="hero-search-input" class="sr-only">Buscar na wiki</label>
+            <input id="hero-search-input" class="input" type="search" placeholder="Ex.: Itachi, Pedra de Refino, Arena…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hero-search-results">
+            <div class="search-results" id="hero-search-results" role="listbox" aria-label="Resultados da busca" hidden></div>
+            <span class="sr-only sr-status" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="hero-mascot" aria-hidden="true">
+          <img src="assets/images/ninjas/n1.webp" alt="" width="280" height="340">
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="marquee-title">
+        <div class="section-head centered">
+          <span class="eyebrow"><i class="fa-solid fa-user-ninja" aria-hidden="true"></i>Personagens</span>
+          <h2 id="marquee-title">Os ninjas do jogo</h2><p>50 personagens com atributos, habilidades e sinergias. Passe o mouse para pausar.</p>
+        </div>
+        <div class="ninja-marquee"><div class="marquee-row"><div class="marquee-track" id="marquee-a"></div></div></div>
+        <div class="stats-inline" aria-label="Números da wiki">
+          <div class="stat-inline"><span class="stat-value" data-stat="ninjas">0</span><span class="stat-label">Ninjas</span></div>
+          <div class="stat-inline"><span class="stat-value" data-stat="items">0</span><span class="stat-label">Itens</span></div>
+          <div class="stat-inline"><span class="stat-value" data-stat="events">0</span><span class="stat-label">Eventos ativos</span></div>
+          <div class="stat-inline"><span class="stat-value" data-stat="updates">0</span><span class="stat-label">Atualizações</span></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="nav-title">
+        <div class="section-head centered">
+          <span class="eyebrow"><i class="fa-solid fa-compass" aria-hidden="true"></i>Seções</span>
+          <h2 id="nav-title">Explore a wiki</h2><p>Cada parte do jogo explicada, com filtros, busca e links que você pode compartilhar.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-user-ninja" aria-hidden="true"></i></span><span class="badge badge-warning">Popular</span></div>
+            <h3><a class="card-link" href="pages/ninjas.html">Ninjas</a></h3>
+            <p>Qualidade, atributos, habilidades e como conseguir cada ninja.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/itens.html">Itens</a></h3>
+            <p>Para que serve cada item e de onde ele vem.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/equipamentos.html">Equipamentos</a></h3>
+            <p>Sets de 2 e 4 peças, bônus e atributos.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/sistemas.html">Sistemas</a></h3>
+            <p>Como funciona cada parte do jogo.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><span class="badge badge-solid">Novo</span></div>
+            <h3><a class="card-link" href="pages/eventos.html">Eventos</a></h3>
+            <p>Regras e recompensas de cada evento.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/calendario.html">Calendário</a></h3>
+            <p>Eventos ativos e próximos, mês a mês.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i></span><span class="badge badge-warning">Popular</span></div>
+            <h3><a class="card-link" href="pages/tier-list.html">Tier list</a></h3>
+            <p>Personagens ordenados por função e nível.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/times.html">Times recomendados</a></h3>
+            <p>As melhores formações de 6 por modo e orçamento.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/duvidas.html">Dúvidas</a></h3>
+            <p>Perguntas frequentes, com busca.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="nav-card-top"><span class="feature-icon"><i class="fa-solid fa-link" aria-hidden="true"></i></span></div>
+            <h3><a class="card-link" href="pages/links.html">Links</a></h3>
+            <p>Downloads, grupos, site oficial e suporte.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="quick-title">
+        <div class="section-head centered">
+          <span class="eyebrow"><i class="fa-solid fa-download" aria-hidden="true"></i>Comunidade</span>
+          <h2 id="quick-title">Downloads e canais oficiais</h2>
+        </div>
+        <div class="grid grid-3" id="quick-links"><div class="skeleton skeleton-card" style="height:76px" aria-hidden="true"></div><div class="skeleton skeleton-card" style="height:76px" aria-hidden="true"></div><div class="skeleton skeleton-card" style="height:76px" aria-hidden="true"></div><div class="skeleton skeleton-card" style="height:76px" aria-hidden="true"></div><div class="skeleton skeleton-card" style="height:76px" aria-hidden="true"></div><div class="skeleton skeleton-card" style="height:76px" aria-hidden="true"></div></div>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <div class="section-head centered">
+          <span class="eyebrow"><i class="fa-solid fa-circle-question" aria-hidden="true"></i>Perguntas frequentes</span>
+          <h2 id="faq-title">Dúvidas sobre o jogo</h2>
+        </div>
+        <div class="faq-preview-list">
+          <details class="faq-preview"><summary>Como rerollar a conta?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Na tela inicial, toque em Configurações › Conta › Trocar servidor e crie um personagem novo. As primeiras 30 invocações do tutorial têm garantia de um SSR.</p></details>
+          <details class="faq-preview"><summary>Qual é o melhor ninja para começar?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Ninjas SSR de função Suporte, como Jiraiya·Sábio ou Tsunade·Hokage, deixam a campanha muito mais fácil e continuam úteis no fim do jogo.</p></details>
+          <details class="faq-preview"><summary>Como conseguir mais estamina?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Coma Ramen Ichiraku três vezes por dia, resgate o almoço e o jantar no login e compre Poções de Chakra na loja da guilda.</p></details>
+          <details class="faq-preview"><summary>Vale a pena gastar cristais logo no início?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Guarde para banners limitados. Gaste só em estamina dobrada nos primeiros 7 dias, quando a EXP é maior.</p></details>
+          <details class="faq-preview"><summary>O que fazer todos os dias?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Missões diárias, 5 lutas de Arena, Masmorras de Recursos, doação à guilda e troca de Pontos de Amizade.</p></details>
+          <details class="faq-preview"><summary>Como subir as estrelas de um ninja?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Junte fragmentos do mesmo ninja (Missões de Elite, lojas e eventos). Da 6ª estrela em diante também é preciso Cristal de Evolução.</p></details>
+        </div>
+        <p class="center-link"><a class="btn btn-hero" href="pages/duvidas.html">Ver todas as 30 dúvidas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+      </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 Ninja Revolution Wiki — projeto de fãs, sem vínculo oficial. <span class="footer-version">v1.1.3</span> · dados atualizados em 03/12/2026</p>
+      <ul class="footer-links">
+        <li><a href="pages/links.html">Links oficiais</a></li>
+        <li><a href="pages/duvidas.html">Dúvidas</a></li>
+        <li><a href="pages/links.html#termos">Termos de uso</a></li>
+        <li><a href="pages/links.html#privacidade">Privacidade</a></li>
+      </ul>
+    </div>
+  </footer>
+  <button type="button" class="back-to-top" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+  <div class="toast-region" aria-live="polite"></div>
+</body>
+</html>

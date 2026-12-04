@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendário · Ninja Revolution Wiki</title>
+  <meta name="description" content="Calendário: Eventos ativos e próximos, mês a mês. — Ninja Revolution Wiki.">
+  <meta name="theme-color" content="#080809">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ninja Revolution Wiki">
+  <meta property="og:title" content="Calendário · Ninja Revolution Wiki">
+  <meta property="og:description" content="Calendário: Eventos ativos e próximos, mês a mês. — Ninja Revolution Wiki.">
+  <meta property="og:image" content="http://45.40.99.65/assets/images/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/images/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="../assets/images/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="../data/wiki-data.json" as="fetch" type="application/json" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <script type="module" src="../assets/js/main.js"></script>
+</head>
+<body data-page="calendario">
+
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="btn btn-ghost btn-icon menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      <a class="brand" href="../index.html" aria-label="Ninja Revolution Wiki — início">
+        <img src="../assets/images/logo-sm.svg" alt="" width="32" height="32">
+        <span>Ninja Revolution<small>Wiki · <span data-version>v1.1.3</span></small></span>
+      </a>
+      <nav class="top-nav" aria-label="Seções principais">
+        <ul><li><a href="../pages/ninjas.html">Ninjas</a></li><li><a href="../pages/itens.html">Itens</a></li><li><a href="../pages/equipamentos.html">Equipamentos</a></li><li><a href="../pages/eventos.html">Eventos</a></li><li><a href="../pages/tier-list.html">Tier list</a></li><li><a href="../pages/times.html">Times</a></li>
+          <li><button type="button" class="top-nav-more" aria-current="true" data-dropdown="hover" aria-controls="more-menu">Mais <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            <div class="dropdown-menu" id="more-menu" role="menu" aria-label="Mais seções"><a class="dropdown-item" role="menuitem" href="../pages/sistemas.html"><i class="fa-solid fa-gears" aria-hidden="true"></i>Sistemas</a><a class="dropdown-item" role="menuitem" href="../pages/calendario.html"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i>Calendário</a><a class="dropdown-item" role="menuitem" href="../pages/duvidas.html"><i class="fa-solid fa-circle-question" aria-hidden="true"></i>Dúvidas</a><a class="dropdown-item" role="menuitem" href="../pages/links.html"><i class="fa-solid fa-link" aria-hidden="true"></i>Links</a></div></li>
+        </ul>
+      </nav>
+      <div class="header-search search-box" data-search="global" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <label for="global-search" class="sr-only">Buscar na wiki</label>
+        <input id="global-search" class="input" type="search" placeholder="Buscar…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="global-search-results">
+        <kbd aria-hidden="true">/</kbd>
+        <div class="search-results" id="global-search-results" role="listbox" aria-label="Resultados da busca" hidden></div>
+        <span class="sr-only sr-status" aria-live="polite"></span>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-icon" href="https://discord.gg/THx8QpXSWb" target="_blank" rel="noopener noreferrer" aria-label="Discord (abre em nova aba)"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Menu lateral">
+      <p class="sidebar-label">Wiki</p><ul class="sidebar-nav">
+      <li><a href="../index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="label-text">Início</span></a></li>
+      <li><a href="../pages/ninjas.html"><i class="fa-solid fa-user-ninja" aria-hidden="true"></i><span class="label-text">Ninjas</span></a></li>
+      <li><a href="../pages/itens.html"><i class="fa-solid fa-flask" aria-hidden="true"></i><span class="label-text">Itens</span></a></li>
+      <li><a href="../pages/equipamentos.html"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span class="label-text">Equipamentos</span></a></li>
+      <li><a href="../pages/sistemas.html"><i class="fa-solid fa-gears" aria-hidden="true"></i><span class="label-text">Sistemas</span></a></li>
+      </ul>
+      <p class="sidebar-label">Ao vivo</p><ul class="sidebar-nav">
+      <li><a href="../pages/eventos.html"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span class="label-text">Eventos</span></a></li>
+      <li><a href="../pages/calendario.html" aria-current="page"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><span class="label-text">Calendário</span></a></li>
+      </ul>
+      <p class="sidebar-label">Guias</p><ul class="sidebar-nav">
+      <li><a href="../pages/tier-list.html"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i><span class="label-text">Tier list</span></a></li>
+      <li><a href="../pages/times.html"><i class="fa-solid fa-people-group" aria-hidden="true"></i><span class="label-text">Times recomendados</span></a></li>
+      <li><a href="../pages/duvidas.html"><i class="fa-solid fa-circle-question" aria-hidden="true"></i><span class="label-text">Dúvidas</span></a></li>
+      </ul>
+      <p class="sidebar-label">Comunidade</p><ul class="sidebar-nav">
+      <li><a href="../pages/links.html"><i class="fa-solid fa-link" aria-hidden="true"></i><span class="label-text">Links</span></a></li>
+      </ul>
+      </aside>
+    <div class="sidebar-overlay" aria-hidden="true"></div>
+    <main id="main" class="content" tabindex="-1">
+      <noscript><p class="notice">Esta wiki precisa de JavaScript para carregar os dados.</p></noscript>
+      <div id="page-content">
+      <nav class="breadcrumbs" aria-label="Trilha de navegação">
+        <ol><li><a href="../index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="sr-only">Início</span></a></li><li><span aria-current="page">Calendário</span></li></ol>
+      </nav>
+      <header class="page-header">
+        <span class="eyebrow"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i>Ao vivo</span>
+        <h1>Calendário</h1>
+        <p class="lead">Visão mensal dos eventos. Toque em um dia para ver a lista de eventos daquele dia. Use as setas do teclado para navegar entre os dias.</p>
+        <div class="page-header-extra"></div>
+      </header>
+      <div class="with-aside">
+        <section class="card card-body" aria-labelledby="cal-title">
+          <div class="cal-toolbar">
+            <button type="button" class="btn btn-ghost btn-icon btn-sm" id="cal-prev" aria-label="Mês anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <button type="button" class="btn btn-ghost btn-icon btn-sm" id="cal-next" aria-label="Próximo mês"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+            <h2 id="cal-title" aria-live="polite">—</h2>
+            <label class="sr-only" for="cal-month">Mês</label><select id="cal-month" class="select"></select>
+            <label class="sr-only" for="cal-year">Ano</label><select id="cal-year" class="select"></select>
+            <button type="button" class="btn btn-outline btn-sm" id="cal-today">Hoje</button>
+          </div>
+          <div class="cal-grid" id="cal-grid" role="grid" aria-labelledby="cal-title"><div class="skeleton" style="height:520px;grid-column:1/-1" aria-hidden="true"></div></div>
+          <ul class="cal-legend" id="cal-legend" aria-label="Legenda de tipos de evento"></ul>
+        </section>
+        <aside class="card cal-aside" aria-labelledby="day-title">
+          <div class="card-header"><h2 id="day-title">Eventos do dia</h2></div>
+          <div class="card-body" style="padding-top:0" id="cal-day-panel" aria-live="polite"></div>
+        </aside>
+      </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 Ninja Revolution Wiki — projeto de fãs, sem vínculo oficial. <span class="footer-version">v1.1.3</span> · dados atualizados em 03/12/2026</p>
+      <ul class="footer-links">
+        <li><a href="../pages/links.html">Links oficiais</a></li>
+        <li><a href="../pages/duvidas.html">Dúvidas</a></li>
+        <li><a href="../pages/links.html#termos">Termos de uso</a></li>
+        <li><a href="../pages/links.html#privacidade">Privacidade</a></li>
+      </ul>
+    </div>
+  </footer>
+  <button type="button" class="back-to-top" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+  <div class="toast-region" aria-live="polite"></div>
+</body>
+</html>

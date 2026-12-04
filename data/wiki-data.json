@@ -1,0 +1,6339 @@
+{
+ "meta": {
+  "game": "Ninja Revolution",
+  "version": "1.1.3",
+  "updated": "2026-12-03"
+ },
+ "ninjas": [
+  {
+   "id": "n1",
+   "name": "Itachi·Susanoo",
+   "quality": "UR",
+   "element": "Fogo",
+   "role": "DPS",
+   "tags": [
+    "Uchiha",
+    "Akatsuki",
+    "Sharingan"
+   ],
+   "stats": {
+    "hp": 44070,
+    "atk": 5410,
+    "def": 1680,
+    "spd": 120
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 28% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Estilo Fogo: Grande Bola de Fogo",
+     "desc": "Causa 289% do ataque como dano de Fogo em um inimigo e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n2",
+    "n11",
+    "n18"
+   ],
+   "isNew": false,
+   "isPopular": true,
+   "image": "assets/images/ninjas/n1.webp",
+   "head": "assets/images/ninjas/heads/n1.webp"
+  },
+  {
+   "id": "n2",
+   "name": "Madara no Auge",
+   "quality": "UR",
+   "element": "Fogo",
+   "role": "Híbrido",
+   "tags": [
+    "Uchiha",
+    "Lenda",
+    "Sharingan"
+   ],
+   "stats": {
+    "hp": 46400,
+    "atk": 4855,
+    "def": 2165,
+    "spd": 107
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Fluxo Adaptativo",
+     "desc": "Ganha 27% de ataque quando acima de 50% de vida e 27% de defesa abaixo; dura 2 turnos."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Chamas do Dragão",
+     "desc": "Causa 291% do ataque como dano de Fogo em dois inimigos aleatórios e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n1",
+    "n18",
+    "n7"
+   ],
+   "isNew": false,
+   "isPopular": true,
+   "image": "assets/images/ninjas/n2.webp",
+   "head": "assets/images/ninjas/heads/n2.webp"
+  },
+  {
+   "id": "n3",
+   "name": "Indra·Olho de Fada",
+   "quality": "UR",
+   "element": "Raio",
+   "role": "DPS",
+   "tags": [
+    "Ōtsutsuki",
+    "Lenda"
+   ],
+   "stats": {
+    "hp": 41570,
+    "atk": 5880,
+    "def": 1740,
+    "spd": 120
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 31% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Trovão Negro",
+     "desc": "Causa 220% do ataque como dano de Raio em um inimigo com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n4",
+    "n2",
+    "n8"
+   ],
+   "isNew": true,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n3.webp",
+   "head": "assets/images/ninjas/heads/n3.webp"
+  },
+  {
+   "id": "n4",
+   "name": "Vontade de Kaguya",
+   "quality": "UR",
+   "element": "Terra",
+   "role": "Controle",
+   "tags": [
+    "Ōtsutsuki",
+    "Lenda"
+   ],
+   "stats": {
+    "hp": 44740,
+    "atk": 4410,
+    "def": 1995,
+    "spd": 135
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 30% de chance de atordoar por 2 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Florescer de Madeira",
+     "desc": "Causa 263% do ataque como dano de Terra em a linha de trás inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n3",
+    "n8",
+    "n2"
+   ],
+   "isNew": true,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n4.webp",
+   "head": "assets/images/ninjas/heads/n4.webp"
+  },
+  {
+   "id": "n5",
+   "name": "Nagato",
+   "quality": "UR",
+   "element": "Água",
+   "role": "Controle",
+   "tags": [
+    "Akatsuki",
+    "Rinnegan",
+    "Uzumaki"
+   ],
+   "stats": {
+    "hp": 41030,
+    "atk": 4540,
+    "def": 1980,
+    "spd": 136
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 31% de chance de atordoar por 2 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Dragão de Água",
+     "desc": "Causa 225% do ataque como dano de Água em a linha de trás inimiga e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n20",
+    "n1",
+    "n6"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n5.webp",
+   "head": "assets/images/ninjas/heads/n5.webp"
+  },
+  {
+   "id": "n6",
+   "name": "Naruto·Modo Sábio",
+   "quality": "UR",
+   "element": "Vento",
+   "role": "DPS",
+   "tags": [
+    "Uzumaki",
+    "Sábio",
+    "Time 7"
+   ],
+   "stats": {
+    "hp": 44580,
+    "atk": 5795,
+    "def": 1835,
+    "spd": 123
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 31% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Lâmina de Vento",
+     "desc": "Causa 300% do ataque como dano de Vento em um inimigo ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n43",
+    "n5",
+    "n7"
+   ],
+   "isNew": false,
+   "isPopular": true,
+   "image": "assets/images/ninjas/n6.webp",
+   "head": "assets/images/ninjas/heads/n6.webp"
+  },
+  {
+   "id": "n7",
+   "name": "Sasuke·Susanoo",
+   "quality": "UR",
+   "element": "Raio",
+   "role": "DPS",
+   "tags": [
+    "Uchiha",
+    "Time 7",
+    "Sharingan"
+   ],
+   "stats": {
+    "hp": 43950,
+    "atk": 6040,
+    "def": 1745,
+    "spd": 128
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 27% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Armadura de Raio",
+     "desc": "Causa 249% do ataque como dano de Raio em um inimigo com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n10",
+    "n32",
+    "n1"
+   ],
+   "isNew": false,
+   "isPopular": true,
+   "image": "assets/images/ninjas/n7.webp",
+   "head": "assets/images/ninjas/heads/n7.webp"
+  },
+  {
+   "id": "n8",
+   "name": "Hashirama Senju",
+   "quality": "UR",
+   "element": "Terra",
+   "role": "Tank",
+   "tags": [
+    "Senju",
+    "Hokage",
+    "Lenda"
+   ],
+   "stats": {
+    "hp": 59760,
+    "atk": 3680,
+    "def": 3015,
+    "spd": 87
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 33% e provoca o inimigo mais forte por 2 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Avalanche",
+     "desc": "Causa 255% do ataque como dano de Terra em a linha de frente inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n14",
+    "n24",
+    "n4"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n8.webp",
+   "head": "assets/images/ninjas/heads/n8.webp"
+  },
+  {
+   "id": "n9",
+   "name": "Minato·Ressurreição",
+   "quality": "UR",
+   "element": "Raio",
+   "role": "DPS",
+   "tags": [
+    "Hokage",
+    "Namikaze"
+   ],
+   "stats": {
+    "hp": 43010,
+    "atk": 6020,
+    "def": 1650,
+    "spd": 122
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 31% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Lâmina Relâmpago",
+     "desc": "Causa 229% do ataque como dano de Raio em um inimigo com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n8",
+    "n14",
+    "n24"
+   ],
+   "isNew": false,
+   "isPopular": true,
+   "image": "assets/images/ninjas/n9.webp",
+   "head": "assets/images/ninjas/heads/n9.webp"
+  },
+  {
+   "id": "n10",
+   "name": "Kakashi Kamui",
+   "quality": "UR",
+   "element": "Raio",
+   "role": "Híbrido",
+   "tags": [
+    "Hatake",
+    "Sharingan",
+    "Time 7"
+   ],
+   "stats": {
+    "hp": 49750,
+    "atk": 4690,
+    "def": 2375,
+    "spd": 106
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Fluxo Adaptativo",
+     "desc": "Ganha 33% de ataque quando acima de 50% de vida e 33% de defesa abaixo; dura 2 turnos."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Chidori",
+     "desc": "Causa 254% do ataque como dano de Raio em dois inimigos aleatórios com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n7",
+    "n29",
+    "n32"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n10.webp",
+   "head": "assets/images/ninjas/heads/n10.webp"
+  },
+  {
+   "id": "n11",
+   "name": "Obito·Jinchuriki",
+   "quality": "UR",
+   "element": "Fogo",
+   "role": "Controle",
+   "tags": [
+    "Uchiha",
+    "Akatsuki"
+   ],
+   "stats": {
+    "hp": 46050,
+    "atk": 4700,
+    "def": 2030,
+    "spd": 142
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 27% de chance de atordoar por 2 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Estilo Fogo: Grande Bola de Fogo",
+     "desc": "Causa 249% do ataque como dano de Fogo em a linha de trás inimiga e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n1",
+    "n2",
+    "n18"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n11.webp",
+   "head": "assets/images/ninjas/heads/n11.webp"
+  },
+  {
+   "id": "n12",
+   "name": "Kurama·Naruto",
+   "quality": "UR",
+   "element": "Fogo",
+   "role": "Tank",
+   "tags": [
+    "Uzumaki",
+    "Bijuu"
+   ],
+   "stats": {
+    "hp": 60130,
+    "atk": 3600,
+    "def": 2845,
+    "spd": 78
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 32% e provoca o inimigo mais forte por 2 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Chamas do Dragão",
+     "desc": "Causa 247% do ataque como dano de Fogo em a linha de frente inimiga e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação limitada em eventos de Gacha; fragmentos no Festival e na Loja de Honra (rotativa).",
+   "synergy": [
+    "n5",
+    "n6",
+    "n21"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n12.webp",
+   "head": "assets/images/ninjas/heads/n12.webp"
+  },
+  {
+   "id": "n13",
+   "name": "Jiraiya·Sábio",
+   "quality": "SSR",
+   "element": "Fogo",
+   "role": "Suporte",
+   "tags": [
+    "Sannin",
+    "Sábio"
+   ],
+   "stats": {
+    "hp": 40510,
+    "atk": 3180,
+    "def": 1960,
+    "spd": 107
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 25% do ataque e remove 2 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Fênix Flamejante",
+     "desc": "Causa 206% do ataque como dano de Fogo em todos os inimigos e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n31",
+    "n6",
+    "n14"
+   ],
+   "isNew": false,
+   "isPopular": true,
+   "image": "assets/images/ninjas/n13.webp",
+   "head": "assets/images/ninjas/heads/n13.webp"
+  },
+  {
+   "id": "n14",
+   "name": "Tsunade·Hokage",
+   "quality": "SSR",
+   "element": "Terra",
+   "role": "Suporte",
+   "tags": [
+    "Sannin",
+    "Senju",
+    "Hokage"
+   ],
+   "stats": {
+    "hp": 38390,
+    "atk": 3250,
+    "def": 1800,
+    "spd": 109
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 27% do ataque e remove 2 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Florescer de Madeira",
+     "desc": "Causa 235% do ataque como dano de Terra em todos os inimigos e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n8",
+    "n24",
+    "n9"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n14.webp",
+   "head": "assets/images/ninjas/heads/n14.webp"
+  },
+  {
+   "id": "n15",
+   "name": "Orochimaru (Akatsuki)",
+   "quality": "SSR",
+   "element": "Vento",
+   "role": "Controle",
+   "tags": [
+    "Sannin",
+    "Akatsuki"
+   ],
+   "stats": {
+    "hp": 35850,
+    "atk": 4225,
+    "def": 1735,
+    "spd": 128
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 21% de chance de atordoar por 2 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Rasenshuriken",
+     "desc": "Causa 203% do ataque como dano de Vento em a linha de trás inimiga ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n19",
+    "n36",
+    "n1"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n15.webp",
+   "head": "assets/images/ninjas/heads/n15.webp"
+  },
+  {
+   "id": "n16",
+   "name": "Mei Terumi",
+   "quality": "SSR",
+   "element": "Água",
+   "role": "DPS",
+   "tags": [
+    "Kage",
+    "Névoa"
+   ],
+   "stats": {
+    "hp": 35530,
+    "atk": 4740,
+    "def": 1520,
+    "spd": 123
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 27% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Prisão de Água",
+     "desc": "Causa 237% do ataque como dano de Água em um inimigo e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n20",
+    "n17",
+    "n21"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n16.webp",
+   "head": "assets/images/ninjas/heads/n16.webp"
+  },
+  {
+   "id": "n17",
+   "name": "Quarto Raikage",
+   "quality": "SSR",
+   "element": "Raio",
+   "role": "Tank",
+   "tags": [
+    "Kage",
+    "Nuvem"
+   ],
+   "stats": {
+    "hp": 50250,
+    "atk": 2965,
+    "def": 2400,
+    "spd": 81
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 21% e provoca o inimigo mais forte por 2 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Armadura de Raio",
+     "desc": "Causa 203% do ataque como dano de Raio em a linha de frente inimiga com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n16",
+    "n21",
+    "n26"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n17.webp",
+   "head": "assets/images/ninjas/heads/n17.webp"
+  },
+  {
+   "id": "n18",
+   "name": "Shisui Uchiha",
+   "quality": "SSR",
+   "element": "Fogo",
+   "role": "Controle",
+   "tags": [
+    "Uchiha",
+    "Sharingan"
+   ],
+   "stats": {
+    "hp": 38100,
+    "atk": 3985,
+    "def": 1680,
+    "spd": 137
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 22% de chance de atordoar por 2 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Fênix Flamejante",
+     "desc": "Causa 226% do ataque como dano de Fogo em a linha de trás inimiga e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n1",
+    "n2",
+    "n7"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n18.webp",
+   "head": "assets/images/ninjas/heads/n18.webp"
+  },
+  {
+   "id": "n19",
+   "name": "Konan·Sapo",
+   "quality": "SSR",
+   "element": "Vento",
+   "role": "Suporte",
+   "tags": [
+    "Akatsuki",
+    "Chuva"
+   ],
+   "stats": {
+    "hp": 39360,
+    "atk": 3205,
+    "def": 1970,
+    "spd": 113
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 25% do ataque e remove 2 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Tornado Celeste",
+     "desc": "Causa 253% do ataque como dano de Vento em todos os inimigos ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n15",
+    "n36",
+    "n1"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n19.webp",
+   "head": "assets/images/ninjas/heads/n19.webp"
+  },
+  {
+   "id": "n20",
+   "name": "Kisame·Fusão Samehada",
+   "quality": "SSR",
+   "element": "Água",
+   "role": "Tank",
+   "tags": [
+    "Akatsuki",
+    "Névoa"
+   ],
+   "stats": {
+    "hp": 51320,
+    "atk": 2980,
+    "def": 2350,
+    "spd": 82
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 24% e provoca o inimigo mais forte por 2 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Dragão de Água",
+     "desc": "Causa 208% do ataque como dano de Água em a linha de frente inimiga e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n5",
+    "n16",
+    "n1"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n20.webp",
+   "head": "assets/images/ninjas/heads/n20.webp"
+  },
+  {
+   "id": "n21",
+   "name": "Gaara·Grande Guerra",
+   "quality": "SSR",
+   "element": "Terra",
+   "role": "Tank",
+   "tags": [
+    "Kage",
+    "Areia",
+    "Bijuu"
+   ],
+   "stats": {
+    "hp": 48810,
+    "atk": 2845,
+    "def": 2625,
+    "spd": 85
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 21% e provoca o inimigo mais forte por 2 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Golem de Pedra",
+     "desc": "Causa 265% do ataque como dano de Terra em a linha de frente inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n26",
+    "n12",
+    "n16"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n21.webp",
+   "head": "assets/images/ninjas/heads/n21.webp"
+  },
+  {
+   "id": "n22",
+   "name": "Sakura·Byakugo",
+   "quality": "SSR",
+   "element": "Terra",
+   "role": "Suporte",
+   "tags": [
+    "Time 7",
+    "Médica"
+   ],
+   "stats": {
+    "hp": 38790,
+    "atk": 3020,
+    "def": 1965,
+    "spd": 113
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 25% do ataque e remove 2 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Partícula Liberada",
+     "desc": "Causa 219% do ataque como dano de Terra em todos os inimigos e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n25",
+    "n6",
+    "n7"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n22.webp",
+   "head": "assets/images/ninjas/heads/n22.webp"
+  },
+  {
+   "id": "n23",
+   "name": "Gai·Portão da Morte",
+   "quality": "SSR",
+   "element": "Fogo",
+   "role": "DPS",
+   "tags": [
+    "Taijutsu",
+    "Folha"
+   ],
+   "stats": {
+    "hp": 35070,
+    "atk": 5205,
+    "def": 1575,
+    "spd": 115
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 28% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Fênix Flamejante",
+     "desc": "Causa 197% do ataque como dano de Fogo em um inimigo e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n45",
+    "n37",
+    "n38"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n23.webp",
+   "head": "assets/images/ninjas/heads/n23.webp"
+  },
+  {
+   "id": "n24",
+   "name": "Tobirama Senju",
+   "quality": "SSR",
+   "element": "Água",
+   "role": "Híbrido",
+   "tags": [
+    "Senju",
+    "Hokage"
+   ],
+   "stats": {
+    "hp": 44820,
+    "atk": 4235,
+    "def": 1885,
+    "spd": 110
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Fluxo Adaptativo",
+     "desc": "Ganha 23% de ataque quando acima de 50% de vida e 23% de defesa abaixo; dura 2 turnos."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Névoa Oculta",
+     "desc": "Causa 222% do ataque como dano de Água em dois inimigos aleatórios e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n8",
+    "n14",
+    "n9"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n24.webp",
+   "head": "assets/images/ninjas/heads/n24.webp"
+  },
+  {
+   "id": "n25",
+   "name": "Kabuto·Manto de Serpente",
+   "quality": "SSR",
+   "element": "Terra",
+   "role": "Suporte",
+   "tags": [
+    "Sábio",
+    "Médica"
+   ],
+   "stats": {
+    "hp": 39840,
+    "atk": 3270,
+    "def": 1970,
+    "spd": 114
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 24% do ataque e remove 2 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Muralha de Terra",
+     "desc": "Causa 228% do ataque como dano de Terra em todos os inimigos e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n22",
+    "n6",
+    "n13"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n25.webp",
+   "head": "assets/images/ninjas/heads/n25.webp"
+  },
+  {
+   "id": "n26",
+   "name": "Onoki·Grande Guerra",
+   "quality": "SSR",
+   "element": "Terra",
+   "role": "Controle",
+   "tags": [
+    "Kage",
+    "Pedra"
+   ],
+   "stats": {
+    "hp": 36730,
+    "atk": 4055,
+    "def": 1705,
+    "spd": 142
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 28% de chance de atordoar por 2 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Golem de Pedra",
+     "desc": "Causa 204% do ataque como dano de Terra em a linha de trás inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n21",
+    "n35",
+    "n16"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n26.webp",
+   "head": "assets/images/ninjas/heads/n26.webp"
+  },
+  {
+   "id": "n27",
+   "name": "Hinata·Conto de Natal",
+   "quality": "SSR",
+   "element": "Água",
+   "role": "Suporte",
+   "tags": [
+    "Hyuga",
+    "Byakugan",
+    "Festival"
+   ],
+   "stats": {
+    "hp": 38390,
+    "atk": 3040,
+    "def": 1740,
+    "spd": 109
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 24% do ataque e remove 2 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Tubarão Gigante",
+     "desc": "Causa 189% do ataque como dano de Água em todos os inimigos e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n42",
+    "n37",
+    "n28"
+   ],
+   "isNew": true,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n27.webp",
+   "head": "assets/images/ninjas/heads/n27.webp"
+  },
+  {
+   "id": "n28",
+   "name": "Minato·Festival da Primavera",
+   "quality": "SSR",
+   "element": "Vento",
+   "role": "DPS",
+   "tags": [
+    "Hokage",
+    "Festival"
+   ],
+   "stats": {
+    "hp": 35130,
+    "atk": 5045,
+    "def": 1435,
+    "spd": 128
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 26% e, ao derrotar um inimigo, recupera 2% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Foice do Vácuo",
+     "desc": "Causa 198% do ataque como dano de Vento em um inimigo ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Invocação de Ninjas (comum e avançada), Loja de Honra e marcos de eventos.",
+   "synergy": [
+    "n8",
+    "n9",
+    "n14"
+   ],
+   "isNew": true,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n28.webp",
+   "head": "assets/images/ninjas/heads/n28.webp"
+  },
+  {
+   "id": "n29",
+   "name": "Kakashi·ANBU",
+   "quality": "SR",
+   "element": "Raio",
+   "role": "DPS",
+   "tags": [
+    "Hatake",
+    "ANBU"
+   ],
+   "stats": {
+    "hp": 32080,
+    "atk": 4145,
+    "def": 1275,
+    "spd": 119
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 22% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Lâmina Relâmpago",
+     "desc": "Causa 193% do ataque como dano de Raio em um inimigo com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n10",
+    "n30",
+    "n41"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n29.webp",
+   "head": "assets/images/ninjas/heads/n29.webp"
+  },
+  {
+   "id": "n30",
+   "name": "Itachi·ANBU",
+   "quality": "SR",
+   "element": "Fogo",
+   "role": "Controle",
+   "tags": [
+    "Uchiha",
+    "ANBU"
+   ],
+   "stats": {
+    "hp": 33220,
+    "atk": 3550,
+    "def": 1430,
+    "spd": 125
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 21% de chance de atordoar por 1 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Amaterasu",
+     "desc": "Causa 207% do ataque como dano de Fogo em a linha de trás inimiga e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n1",
+    "n2",
+    "n11"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n30.webp",
+   "head": "assets/images/ninjas/heads/n30.webp"
+  },
+  {
+   "id": "n31",
+   "name": "Jiraiya Jovem",
+   "quality": "SR",
+   "element": "Fogo",
+   "role": "Híbrido",
+   "tags": [
+    "Sannin"
+   ],
+   "stats": {
+    "hp": 35930,
+    "atk": 3610,
+    "def": 1755,
+    "spd": 108
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Fluxo Adaptativo",
+     "desc": "Ganha 16% de ataque quando acima de 50% de vida e 16% de defesa abaixo; dura 1 turnos."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Estilo Fogo: Grande Bola de Fogo",
+     "desc": "Causa 169% do ataque como dano de Fogo em dois inimigos aleatórios e aplica Queimadura por 2 turnos."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n13",
+    "n14",
+    "n15"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n31.webp",
+   "head": "assets/images/ninjas/heads/n31.webp"
+  },
+  {
+   "id": "n32",
+   "name": "Sasuke·Selo Amaldiçoado",
+   "quality": "SR",
+   "element": "Raio",
+   "role": "DPS",
+   "tags": [
+    "Uchiha",
+    "Time 7"
+   ],
+   "stats": {
+    "hp": 31620,
+    "atk": 4180,
+    "def": 1340,
+    "spd": 114
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 18% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Armadura de Raio",
+     "desc": "Causa 230% do ataque como dano de Raio em um inimigo com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n7",
+    "n10",
+    "n1"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n32.webp",
+   "head": "assets/images/ninjas/heads/n32.webp"
+  },
+  {
+   "id": "n33",
+   "name": "Hidan·Possessão",
+   "quality": "SR",
+   "element": "Terra",
+   "role": "Híbrido",
+   "tags": [
+    "Akatsuki",
+    "Imortal"
+   ],
+   "stats": {
+    "hp": 36050,
+    "atk": 3590,
+    "def": 1655,
+    "spd": 102
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Fluxo Adaptativo",
+     "desc": "Ganha 16% de ataque quando acima de 50% de vida e 16% de defesa abaixo; dura 1 turnos."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Avalanche",
+     "desc": "Causa 218% do ataque como dano de Terra em dois inimigos aleatórios e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n34",
+    "n35",
+    "n44"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n33.webp",
+   "head": "assets/images/ninjas/heads/n33.webp"
+  },
+  {
+   "id": "n34",
+   "name": "Kakuzu",
+   "quality": "SR",
+   "element": "Terra",
+   "role": "Tank",
+   "tags": [
+    "Akatsuki",
+    "Imortal"
+   ],
+   "stats": {
+    "hp": 44420,
+    "atk": 2680,
+    "def": 2020,
+    "spd": 80
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 15% e provoca o inimigo mais forte por 1 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Florescer de Madeira",
+     "desc": "Causa 173% do ataque como dano de Terra em a linha de frente inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n33",
+    "n35",
+    "n44"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n34.webp",
+   "head": "assets/images/ninjas/heads/n34.webp"
+  },
+  {
+   "id": "n35",
+   "name": "Deidara",
+   "quality": "SR",
+   "element": "Terra",
+   "role": "DPS",
+   "tags": [
+    "Akatsuki",
+    "Pedra"
+   ],
+   "stats": {
+    "hp": 33810,
+    "atk": 4465,
+    "def": 1225,
+    "spd": 118
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 18% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Muralha de Terra",
+     "desc": "Causa 213% do ataque como dano de Terra em um inimigo e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n26",
+    "n33",
+    "n34"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n35.webp",
+   "head": "assets/images/ninjas/heads/n35.webp"
+  },
+  {
+   "id": "n36",
+   "name": "Sasori",
+   "quality": "SR",
+   "element": "Vento",
+   "role": "Controle",
+   "tags": [
+    "Akatsuki",
+    "Areia"
+   ],
+   "stats": {
+    "hp": 33710,
+    "atk": 3265,
+    "def": 1395,
+    "spd": 130
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 22% de chance de atordoar por 1 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Lâmina de Vento",
+     "desc": "Causa 198% do ataque como dano de Vento em a linha de trás inimiga ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n15",
+    "n19",
+    "n39"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n36.webp",
+   "head": "assets/images/ninjas/heads/n36.webp"
+  },
+  {
+   "id": "n37",
+   "name": "Neji Hyuga",
+   "quality": "SR",
+   "element": "Vento",
+   "role": "Controle",
+   "tags": [
+    "Hyuga",
+    "Byakugan",
+    "Folha"
+   ],
+   "stats": {
+    "hp": 31700,
+    "atk": 3620,
+    "def": 1590,
+    "spd": 133
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 22% de chance de atordoar por 1 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Grande Rajada",
+     "desc": "Causa 181% do ataque como dano de Vento em a linha de trás inimiga ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n27",
+    "n45",
+    "n48"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n37.webp",
+   "head": "assets/images/ninjas/heads/n37.webp"
+  },
+  {
+   "id": "n38",
+   "name": "Shikamaru Nara",
+   "quality": "SR",
+   "element": "Terra",
+   "role": "Controle",
+   "tags": [
+    "Nara",
+    "Folha"
+   ],
+   "stats": {
+    "hp": 30730,
+    "atk": 3290,
+    "def": 1405,
+    "spd": 136
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 15% de chance de atordoar por 1 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Avalanche",
+     "desc": "Causa 202% do ataque como dano de Terra em a linha de trás inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n41",
+    "n47",
+    "n49"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n38.webp",
+   "head": "assets/images/ninjas/heads/n38.webp"
+  },
+  {
+   "id": "n39",
+   "name": "Temari",
+   "quality": "SR",
+   "element": "Vento",
+   "role": "DPS",
+   "tags": [
+    "Areia"
+   ],
+   "stats": {
+    "hp": 30170,
+    "atk": 4315,
+    "def": 1280,
+    "spd": 124
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 17% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Tornado Celeste",
+     "desc": "Causa 169% do ataque como dano de Vento em um inimigo ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n36",
+    "n40",
+    "n21"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n39.webp",
+   "head": "assets/images/ninjas/heads/n39.webp"
+  },
+  {
+   "id": "n40",
+   "name": "Kankuro",
+   "quality": "SR",
+   "element": "Vento",
+   "role": "Controle",
+   "tags": [
+    "Areia"
+   ],
+   "stats": {
+    "hp": 33950,
+    "atk": 3225,
+    "def": 1430,
+    "spd": 133
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 18% de chance de atordoar por 1 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Rasenshuriken",
+     "desc": "Causa 213% do ataque como dano de Vento em a linha de trás inimiga ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n36",
+    "n39",
+    "n21"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n40.webp",
+   "head": "assets/images/ninjas/heads/n40.webp"
+  },
+  {
+   "id": "n41",
+   "name": "Yamato",
+   "quality": "SR",
+   "element": "Terra",
+   "role": "Tank",
+   "tags": [
+    "ANBU",
+    "Folha"
+   ],
+   "stats": {
+    "hp": 40580,
+    "atk": 2690,
+    "def": 2060,
+    "spd": 80
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 16% e provoca o inimigo mais forte por 1 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Golem de Pedra",
+     "desc": "Causa 215% do ataque como dano de Terra em a linha de frente inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n46",
+    "n38",
+    "n47"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n41.webp",
+   "head": "assets/images/ninjas/heads/n41.webp"
+  },
+  {
+   "id": "n42",
+   "name": "Hinata·Festival de Verão",
+   "quality": "SR",
+   "element": "Água",
+   "role": "Suporte",
+   "tags": [
+    "Hyuga",
+    "Festival"
+   ],
+   "stats": {
+    "hp": 34860,
+    "atk": 2795,
+    "def": 1560,
+    "spd": 102
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 20% do ataque e remove 1 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Tubarão Gigante",
+     "desc": "Causa 192% do ataque como dano de Água em todos os inimigos e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n27",
+    "n28",
+    "n37"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n42.webp",
+   "head": "assets/images/ninjas/heads/n42.webp"
+  },
+  {
+   "id": "n43",
+   "name": "Boruto Uzumaki",
+   "quality": "SR",
+   "element": "Vento",
+   "role": "Híbrido",
+   "tags": [
+    "Uzumaki",
+    "Nova Geração"
+   ],
+   "stats": {
+    "hp": 35180,
+    "atk": 3450,
+    "def": 1740,
+    "spd": 105
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Fluxo Adaptativo",
+     "desc": "Ganha 16% de ataque quando acima de 50% de vida e 16% de defesa abaixo; dura 1 turnos."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Foice do Vácuo",
+     "desc": "Causa 163% do ataque como dano de Vento em dois inimigos aleatórios ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Missões de Elite (fragmentos), Loja de Guilda e baús de eventos de login.",
+   "synergy": [
+    "n6",
+    "n5",
+    "n12"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n43.webp",
+   "head": "assets/images/ninjas/heads/n43.webp"
+  },
+  {
+   "id": "n44",
+   "name": "Zetsu",
+   "quality": "R",
+   "element": "Terra",
+   "role": "Controle",
+   "tags": [
+    "Akatsuki"
+   ],
+   "stats": {
+    "hp": 26680,
+    "atk": 3045,
+    "def": 1330,
+    "spd": 121
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Olhar Paralisante",
+     "desc": "Ataques têm 12% de chance de atordoar por 1 turno(s)."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Florescer de Madeira",
+     "desc": "Causa 200% do ataque como dano de Terra em a linha de trás inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n33",
+    "n34",
+    "n35"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n44.webp",
+   "head": "assets/images/ninjas/heads/n44.webp"
+  },
+  {
+   "id": "n45",
+   "name": "Rock Lee",
+   "quality": "R",
+   "element": "Vento",
+   "role": "DPS",
+   "tags": [
+    "Taijutsu",
+    "Folha"
+   ],
+   "stats": {
+    "hp": 26010,
+    "atk": 3780,
+    "def": 1125,
+    "spd": 121
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 14% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Rasenshuriken",
+     "desc": "Causa 172% do ataque como dano de Vento em um inimigo ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n23",
+    "n37",
+    "n48"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n45.webp",
+   "head": "assets/images/ninjas/heads/n45.webp"
+  },
+  {
+   "id": "n46",
+   "name": "Sai",
+   "quality": "R",
+   "element": "Água",
+   "role": "Suporte",
+   "tags": [
+    "ANBU",
+    "Folha"
+   ],
+   "stats": {
+    "hp": 27340,
+    "atk": 2425,
+    "def": 1375,
+    "spd": 104
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 9% do ataque e remove 1 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Prisão de Água",
+     "desc": "Causa 206% do ataque como dano de Água em todos os inimigos e reduz a velocidade em 20%."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n41",
+    "n23",
+    "n29"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n46.webp",
+   "head": "assets/images/ninjas/heads/n46.webp"
+  },
+  {
+   "id": "n47",
+   "name": "Kiba Inuzuka",
+   "quality": "R",
+   "element": "Terra",
+   "role": "DPS",
+   "tags": [
+    "Folha"
+   ],
+   "stats": {
+    "hp": 26130,
+    "atk": 3650,
+    "def": 1130,
+    "spd": 110
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 10% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Partícula Liberada",
+     "desc": "Causa 149% do ataque como dano de Terra em um inimigo e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n38",
+    "n41",
+    "n49"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n47.webp",
+   "head": "assets/images/ninjas/heads/n47.webp"
+  },
+  {
+   "id": "n48",
+   "name": "Ino Yamanaka",
+   "quality": "R",
+   "element": "Vento",
+   "role": "Suporte",
+   "tags": [
+    "Folha",
+    "Médica"
+   ],
+   "stats": {
+    "hp": 29530,
+    "atk": 2220,
+    "def": 1300,
+    "spd": 99
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Chakra Curativo",
+     "desc": "No fim de cada turno cura o aliado com menos vida em 14% do ataque e remove 1 efeito negativo."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Foice do Vácuo",
+     "desc": "Causa 162% do ataque como dano de Vento em todos os inimigos ignorando 25% da defesa."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n37",
+    "n45",
+    "n22"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n48.webp",
+   "head": "assets/images/ninjas/heads/n48.webp"
+  },
+  {
+   "id": "n49",
+   "name": "Choji Akimichi",
+   "quality": "R",
+   "element": "Terra",
+   "role": "Tank",
+   "tags": [
+    "Folha"
+   ],
+   "stats": {
+    "hp": 36650,
+    "atk": 2245,
+    "def": 1790,
+    "spd": 74
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Vontade Inabalável",
+     "desc": "Reduz o dano recebido em 9% e provoca o inimigo mais forte por 1 turno(s) no início da batalha."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Florescer de Madeira",
+     "desc": "Causa 147% do ataque como dano de Terra em a linha de frente inimiga e concede escudo de 15% da vida ao usuário."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n38",
+    "n41",
+    "n47"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n49.webp",
+   "head": "assets/images/ninjas/heads/n49.webp"
+  },
+  {
+   "id": "n50",
+   "name": "Tenten",
+   "quality": "R",
+   "element": "Raio",
+   "role": "DPS",
+   "tags": [
+    "Folha"
+   ],
+   "stats": {
+    "hp": 27300,
+    "atk": 3730,
+    "def": 1005,
+    "spd": 113
+   },
+   "skills": [
+    {
+     "type": "Passiva",
+     "name": "Instinto Assassino",
+     "desc": "Aumenta o dano crítico em 11% e, ao derrotar um inimigo, recupera 1% de chakra."
+    },
+    {
+     "type": "Ultimate",
+     "name": "Chidori",
+     "desc": "Causa 169% do ataque como dano de Raio em um inimigo com 30% de chance de paralisar."
+    }
+   ],
+   "obtain": "Campanha principal, recompensas de login e Loja de Amizade.",
+   "synergy": [
+    "n23",
+    "n37",
+    "n38"
+   ],
+   "isNew": false,
+   "isPopular": false,
+   "image": "assets/images/ninjas/n50.webp",
+   "head": "assets/images/ninjas/heads/n50.webp"
+  }
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "name": "Pergaminho de Invocação",
+   "type": "Consumível",
+   "rarity": "Lendário",
+   "description": "Realiza uma invocação na Invocação de Ninjas.",
+   "source": "Evento",
+   "image": "assets/images/items/5085.webp"
+  },
+  {
+   "id": "i2",
+   "name": "Pergaminho de Invocação Avançada",
+   "type": "Consumível",
+   "rarity": "Lendário",
+   "description": "Invocação com chance aumentada de ninjas SSR e UR.",
+   "source": "Passe de temporada",
+   "image": "assets/images/items/5964.webp"
+  },
+  {
+   "id": "i3",
+   "name": "Poção de Chakra",
+   "type": "Consumível",
+   "rarity": "Raro",
+   "description": "Recupera 60 de estamina para missões e campanha.",
+   "source": "Campanha",
+   "image": "assets/images/items/2037.webp"
+  },
+  {
+   "id": "i4",
+   "name": "Pílula de Soldado",
+   "type": "Consumível",
+   "rarity": "Raro",
+   "description": "Concede +10% de ataque à equipe por 30 minutos.",
+   "source": "Loja/Evento",
+   "image": "assets/images/items/8371.webp"
+  },
+  {
+   "id": "i5",
+   "name": "Ramen Ichiraku",
+   "type": "Consumível",
+   "rarity": "Comum",
+   "description": "Restaura 30 de estamina. Pode ser comido 3 vezes por dia.",
+   "source": "Passe de temporada",
+   "image": "assets/images/items/6268.webp"
+  },
+  {
+   "id": "i6",
+   "name": "Pergaminho de EXP (P)",
+   "type": "Consumível",
+   "rarity": "Comum",
+   "description": "Concede 1.000 de experiência a um ninja.",
+   "source": "Campanha",
+   "image": "assets/images/items/4003.webp"
+  },
+  {
+   "id": "i7",
+   "name": "Pergaminho de EXP (M)",
+   "type": "Consumível",
+   "rarity": "Raro",
+   "description": "Concede 5.000 de experiência a um ninja.",
+   "source": "Loja/Evento",
+   "image": "assets/images/items/3058.webp"
+  },
+  {
+   "id": "i8",
+   "name": "Pergaminho de EXP (G)",
+   "type": "Consumível",
+   "rarity": "Épico",
+   "description": "Concede 20.000 de experiência a um ninja.",
+   "source": "Loja",
+   "image": "assets/images/items/5776.webp"
+  },
+  {
+   "id": "i9",
+   "name": "Baú de Fragmentos SSR",
+   "type": "Consumível",
+   "rarity": "Épico",
+   "description": "Escolha 10 fragmentos de um ninja SSR da lista.",
+   "source": "Loja",
+   "image": "assets/images/items/3206.webp"
+  },
+  {
+   "id": "i10",
+   "name": "Baú de Fragmentos UR",
+   "type": "Consumível",
+   "rarity": "Lendário",
+   "description": "Escolha 10 fragmentos de um ninja UR da lista.",
+   "source": "Loja",
+   "image": "assets/images/items/3217.webp"
+  },
+  {
+   "id": "i11",
+   "name": "Cupom de Invocação",
+   "type": "Consumível",
+   "rarity": "Épico",
+   "description": "Desconto de 50% em uma invocação múltipla.",
+   "source": "Passe de temporada",
+   "image": "assets/images/items/5800.webp"
+  },
+  {
+   "id": "i12",
+   "name": "Elixir de Estamina",
+   "type": "Consumível",
+   "rarity": "Épico",
+   "description": "Recupera toda a estamina instantaneamente.",
+   "source": "Evento",
+   "image": "assets/images/items/3301.webp"
+  },
+  {
+   "id": "i13",
+   "name": "Pílula de Sangue",
+   "type": "Consumível",
+   "rarity": "Raro",
+   "description": "Revive um ninja derrotado na Expedição.",
+   "source": "Loja/Evento",
+   "image": "assets/images/items/4013.webp"
+  },
+  {
+   "id": "i14",
+   "name": "Bolsa de Ouro",
+   "type": "Consumível",
+   "rarity": "Comum",
+   "description": "Contém entre 50.000 e 200.000 de ouro.",
+   "source": "Loja",
+   "image": "assets/images/items/3044.webp"
+  },
+  {
+   "id": "i15",
+   "name": "Pergaminho de Talento",
+   "type": "Consumível",
+   "rarity": "Épico",
+   "description": "Reinicia os pontos de talento de um ninja.",
+   "source": "Login diário",
+   "image": "assets/images/items/3019.webp"
+  },
+  {
+   "id": "i16",
+   "name": "Selo de Regressão",
+   "type": "Consumível",
+   "rarity": "Lendário",
+   "description": "Devolve 100% dos recursos investidos em um ninja.",
+   "source": "Loja/Evento",
+   "image": "assets/images/items/3000.webp"
+  },
+  {
+   "id": "i17",
+   "name": "Bilhete de Arena",
+   "type": "Consumível",
+   "rarity": "Comum",
+   "description": "Uma tentativa extra na Arena.",
+   "source": "Loja/Evento",
+   "image": "assets/images/items/8440.webp"
+  },
+  {
+   "id": "i18",
+   "name": "Bilhete de Masmorra",
+   "type": "Consumível",
+   "rarity": "Comum",
+   "description": "Uma entrada extra nas Masmorras de Recursos.",
+   "source": "Evento",
+   "image": "assets/images/items/5718.webp"
+  },
+  {
+   "id": "i19",
+   "name": "Baú de Equipamento",
+   "type": "Consumível",
+   "rarity": "Épico",
+   "description": "Contém uma peça de equipamento aleatória Épica ou superior.",
+   "source": "Campanha",
+   "image": "assets/images/items/3158.webp"
+  },
+  {
+   "id": "i20",
+   "name": "Caixa de Presente de Festival",
+   "type": "Consumível",
+   "rarity": "Raro",
+   "description": "Recompensa aleatória do evento sazonal ativo.",
+   "source": "Evento",
+   "image": "assets/images/items/3135.webp"
+  },
+  {
+   "id": "i21",
+   "name": "Pedra de Refino",
+   "type": "Material",
+   "rarity": "Raro",
+   "description": "Usada para refinar equipamentos (+1 a +5).",
+   "source": "Masmorras de Recursos",
+   "image": "assets/images/items/8500.webp"
+  },
+  {
+   "id": "i22",
+   "name": "Pedra de Refino Superior",
+   "type": "Material",
+   "rarity": "Épico",
+   "description": "Refina equipamentos de +6 a +10.",
+   "source": "Missões de Elite",
+   "image": "assets/images/items/8506.webp"
+  },
+  {
+   "id": "i23",
+   "name": "Pó de Promoção",
+   "type": "Material",
+   "rarity": "Comum",
+   "description": "Material para promover ninjas de patente.",
+   "source": "Missões de Elite",
+   "image": "assets/images/items/8376.webp"
+  },
+  {
+   "id": "i24",
+   "name": "Cristal de Evolução",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Necessário para evoluir ninjas para 6 e 7 estrelas.",
+   "source": "Masmorras de Recursos",
+   "image": "assets/images/items/5665.webp"
+  },
+  {
+   "id": "i25",
+   "name": "Selo de Mão: Tigre",
+   "type": "Material",
+   "rarity": "Raro",
+   "description": "Selo de mão usado para desbloquear técnicas.",
+   "source": "Missões de Elite",
+   "image": "assets/images/items/2176.webp"
+  },
+  {
+   "id": "i26",
+   "name": "Selo de Mão: Dragão",
+   "type": "Material",
+   "rarity": "Épico",
+   "description": "Selo de mão raro para técnicas de nível alto.",
+   "source": "Expedição",
+   "image": "assets/images/items/2179.webp"
+  },
+  {
+   "id": "i27",
+   "name": "Minério de Chakra",
+   "type": "Material",
+   "rarity": "Comum",
+   "description": "Matéria-prima para forjar equipamentos.",
+   "source": "Expedição",
+   "image": "assets/images/items/2101.webp"
+  },
+  {
+   "id": "i28",
+   "name": "Pena de Corvo",
+   "type": "Material",
+   "rarity": "Épico",
+   "description": "Material de evolução de ninjas Uchiha.",
+   "source": "Masmorras de Recursos",
+   "image": "assets/images/items/1102204.webp"
+  },
+  {
+   "id": "i29",
+   "name": "Escama de Tubarão",
+   "type": "Material",
+   "rarity": "Raro",
+   "description": "Material de evolução de ninjas da Névoa.",
+   "source": "Missões de Elite",
+   "image": "assets/images/items/2112.webp"
+  },
+  {
+   "id": "i30",
+   "name": "Essência Selada",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Usada no Selo Amaldiçoado e na megaevolução.",
+   "source": "Loja de Guilda",
+   "image": "assets/images/items/4008.webp"
+  },
+  {
+   "id": "i31",
+   "name": "Pergaminho Rasgado",
+   "type": "Material",
+   "rarity": "Comum",
+   "description": "Junte 10 para formar um Pergaminho de Invocação.",
+   "source": "Decomposição",
+   "image": "assets/images/items/2143.webp"
+  },
+  {
+   "id": "i32",
+   "name": "Núcleo de Bijuu",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Material de despertar de ninjas Jinchuriki.",
+   "source": "Loja de Guilda",
+   "image": "assets/images/items/5767.webp"
+  },
+  {
+   "id": "i33",
+   "name": "Tinta Mágica",
+   "type": "Material",
+   "rarity": "Comum",
+   "description": "Usada para criar selos de mão.",
+   "source": "Expedição",
+   "image": "assets/images/items/8464.webp"
+  },
+  {
+   "id": "i34",
+   "name": "Fio de Chakra",
+   "type": "Material",
+   "rarity": "Raro",
+   "description": "Material de forja para acessórios.",
+   "source": "Expedição",
+   "image": "assets/images/items/2164.webp"
+  },
+  {
+   "id": "i35",
+   "name": "Osso de Invocação",
+   "type": "Material",
+   "rarity": "Épico",
+   "description": "Material para despertar invocações de sapo e serpente.",
+   "source": "Expedição",
+   "image": "assets/images/items/2122.webp"
+  },
+  {
+   "id": "i36",
+   "name": "Folha da Vila",
+   "type": "Material",
+   "rarity": "Comum",
+   "description": "Material comum de promoção de ninjas da Folha.",
+   "source": "Expedição",
+   "image": "assets/images/items/7044.webp"
+  },
+  {
+   "id": "i37",
+   "name": "Areia de Ferro",
+   "type": "Material",
+   "rarity": "Raro",
+   "description": "Material de evolução de ninjas da Areia.",
+   "source": "Decomposição",
+   "image": "assets/images/items/2028.webp"
+  },
+  {
+   "id": "i38",
+   "name": "Chama Negra",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Material raro que reforça técnicas de Fogo.",
+   "source": "Masmorras de Recursos",
+   "image": "assets/images/items/5327.webp"
+  },
+  {
+   "id": "i39",
+   "name": "Fragmento de Itachi·Susanoo",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Itachi·Susanoo ou subir suas estrelas.",
+   "source": "Expedição",
+   "image": "assets/images/ninjas/heads/n1.webp"
+  },
+  {
+   "id": "i40",
+   "name": "Fragmento de Madara no Auge",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Madara no Auge ou subir suas estrelas.",
+   "source": "Missões de Elite",
+   "image": "assets/images/ninjas/heads/n2.webp"
+  },
+  {
+   "id": "i41",
+   "name": "Fragmento de Indra·Olho de Fada",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Indra·Olho de Fada ou subir suas estrelas.",
+   "source": "Decomposição",
+   "image": "assets/images/ninjas/heads/n3.webp"
+  },
+  {
+   "id": "i42",
+   "name": "Fragmento de Vontade de Kaguya",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Vontade de Kaguya ou subir suas estrelas.",
+   "source": "Expedição",
+   "image": "assets/images/ninjas/heads/n4.webp"
+  },
+  {
+   "id": "i43",
+   "name": "Fragmento de Nagato",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Nagato ou subir suas estrelas.",
+   "source": "Missões de Elite",
+   "image": "assets/images/ninjas/heads/n5.webp"
+  },
+  {
+   "id": "i44",
+   "name": "Fragmento de Naruto·Modo Sábio",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Naruto·Modo Sábio ou subir suas estrelas.",
+   "source": "Expedição",
+   "image": "assets/images/ninjas/heads/n6.webp"
+  },
+  {
+   "id": "i45",
+   "name": "Fragmento de Sasuke·Susanoo",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Sasuke·Susanoo ou subir suas estrelas.",
+   "source": "Masmorras de Recursos",
+   "image": "assets/images/ninjas/heads/n7.webp"
+  },
+  {
+   "id": "i46",
+   "name": "Fragmento de Hashirama Senju",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Hashirama Senju ou subir suas estrelas.",
+   "source": "Decomposição",
+   "image": "assets/images/ninjas/heads/n8.webp"
+  },
+  {
+   "id": "i47",
+   "name": "Fragmento de Minato·Ressurreição",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Minato·Ressurreição ou subir suas estrelas.",
+   "source": "Masmorras de Recursos",
+   "image": "assets/images/ninjas/heads/n9.webp"
+  },
+  {
+   "id": "i48",
+   "name": "Fragmento de Kakashi Kamui",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Kakashi Kamui ou subir suas estrelas.",
+   "source": "Decomposição",
+   "image": "assets/images/ninjas/heads/n10.webp"
+  },
+  {
+   "id": "i49",
+   "name": "Fragmento de Obito·Jinchuriki",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Obito·Jinchuriki ou subir suas estrelas.",
+   "source": "Expedição",
+   "image": "assets/images/ninjas/heads/n11.webp"
+  },
+  {
+   "id": "i50",
+   "name": "Fragmento de Kurama·Naruto",
+   "type": "Material",
+   "rarity": "Lendário",
+   "description": "Junte 80 fragmentos para recrutar Kurama·Naruto ou subir suas estrelas.",
+   "source": "Expedição",
+   "image": "assets/images/ninjas/heads/n12.webp"
+  },
+  {
+   "id": "i51",
+   "name": "Kunai Afiada",
+   "type": "Equipamento",
+   "rarity": "Comum",
+   "description": "Arma básica. +120 de ataque.",
+   "source": "Evento",
+   "image": "assets/images/items/2008.webp"
+  },
+  {
+   "id": "i52",
+   "name": "Shuriken Gigante",
+   "type": "Equipamento",
+   "rarity": "Raro",
+   "description": "Arma de arremesso. +340 de ataque, +3% crítico.",
+   "source": "Baú de Equipamento",
+   "image": "assets/images/items/2035.webp"
+  },
+  {
+   "id": "i53",
+   "name": "Samehada",
+   "type": "Equipamento",
+   "rarity": "Lendário",
+   "description": "Espada viva que absorve chakra. +900 de ataque.",
+   "source": "Baú de Equipamento",
+   "image": "assets/images/items/2131.webp"
+  },
+  {
+   "id": "i54",
+   "name": "Leque de Batalha",
+   "type": "Equipamento",
+   "rarity": "Épico",
+   "description": "Arma de vento. +520 de ataque, +5% precisão.",
+   "source": "Masmorra de Equipamento",
+   "image": "assets/images/items/2034.webp"
+  },
+  {
+   "id": "i55",
+   "name": "Protetor de Testa",
+   "type": "Equipamento",
+   "rarity": "Comum",
+   "description": "Cabeça. +800 de vida.",
+   "source": "Masmorra de Equipamento",
+   "image": "assets/images/items/2073.webp"
+  },
+  {
+   "id": "i56",
+   "name": "Máscara ANBU",
+   "type": "Equipamento",
+   "rarity": "Épico",
+   "description": "Cabeça. +1.900 de vida, +4% esquiva.",
+   "source": "Forja",
+   "image": "assets/images/items/2104701.webp"
+  },
+  {
+   "id": "i57",
+   "name": "Colete Chunin",
+   "type": "Equipamento",
+   "rarity": "Comum",
+   "description": "Corpo. +260 de defesa.",
+   "source": "Masmorra de Equipamento",
+   "image": "assets/images/items/2071.webp"
+  },
+  {
+   "id": "i58",
+   "name": "Manto da Akatsuki",
+   "type": "Equipamento",
+   "rarity": "Lendário",
+   "description": "Corpo. +620 de defesa, +6% resistência.",
+   "source": "Evento",
+   "image": "assets/images/items/2174.webp"
+  },
+  {
+   "id": "i59",
+   "name": "Armadura Samurai",
+   "type": "Equipamento",
+   "rarity": "Épico",
+   "description": "Corpo. +480 de defesa.",
+   "source": "Baú de Equipamento",
+   "image": "assets/images/items/2068.webp"
+  },
+  {
+   "id": "i60",
+   "name": "Sandálias Ninja",
+   "type": "Equipamento",
+   "rarity": "Comum",
+   "description": "Pés. +6 de velocidade.",
+   "source": "Baú de Equipamento",
+   "image": "assets/images/items/2069.webp"
+  },
+  {
+   "id": "i61",
+   "name": "Botas do Vento",
+   "type": "Equipamento",
+   "rarity": "Épico",
+   "description": "Pés. +14 de velocidade.",
+   "source": "Forja",
+   "image": "assets/images/items/2072.webp"
+  },
+  {
+   "id": "i62",
+   "name": "Anel do Rinnegan",
+   "type": "Equipamento",
+   "rarity": "Lendário",
+   "description": "Acessório. +8% de dano de habilidade.",
+   "source": "Baú de Equipamento",
+   "image": "assets/images/items/2184.webp"
+  },
+  {
+   "id": "i63",
+   "name": "Colar da Primeira",
+   "type": "Equipamento",
+   "rarity": "Épico",
+   "description": "Acessório. +6% de vida, +4% de cura.",
+   "source": "Baú de Equipamento",
+   "image": "assets/images/items/8375.webp"
+  },
+  {
+   "id": "i64",
+   "name": "Bracelete de Chakra",
+   "type": "Equipamento",
+   "rarity": "Raro",
+   "description": "Acessório. +40 de chakra inicial.",
+   "source": "Mercado Negro",
+   "image": "assets/images/items/2045.webp"
+  },
+  {
+   "id": "i65",
+   "name": "Pergaminho de Selamento",
+   "type": "Equipamento",
+   "rarity": "Raro",
+   "description": "Acessório. +5% de chance de controle.",
+   "source": "Evento",
+   "image": "assets/images/items/2076.webp"
+  },
+  {
+   "id": "i66",
+   "name": "Ouro",
+   "type": "Moeda",
+   "rarity": "Comum",
+   "description": "Moeda básica para subir nível e forjar.",
+   "source": "Torre Infinita",
+   "image": "assets/images/items/4001.webp"
+  },
+  {
+   "id": "i67",
+   "name": "Cristais",
+   "type": "Moeda",
+   "rarity": "Lendário",
+   "description": "Moeda premium para invocações e loja.",
+   "source": "Recarga",
+   "image": "assets/images/items/6051.webp"
+  },
+  {
+   "id": "i68",
+   "name": "Honra",
+   "type": "Moeda",
+   "rarity": "Épico",
+   "description": "Ganha na Arena; troca por fragmentos na Loja de Honra.",
+   "source": "Guilda",
+   "image": "assets/images/items/8350.webp"
+  },
+  {
+   "id": "i69",
+   "name": "Moeda de Guilda",
+   "type": "Moeda",
+   "rarity": "Raro",
+   "description": "Ganha em atividades de guilda.",
+   "source": "Campanha",
+   "image": "assets/images/items/8303.webp"
+  },
+  {
+   "id": "i70",
+   "name": "Moeda de Arena",
+   "type": "Moeda",
+   "rarity": "Raro",
+   "description": "Ganha em batalhas PvP.",
+   "source": "Campanha",
+   "image": "assets/images/items/3229.webp"
+  },
+  {
+   "id": "i71",
+   "name": "Ficha de Festival",
+   "type": "Moeda",
+   "rarity": "Raro",
+   "description": "Moeda do evento sazonal ativo.",
+   "source": "Guilda",
+   "image": "assets/images/items/5018.webp"
+  },
+  {
+   "id": "i72",
+   "name": "Medalha de Expedição",
+   "type": "Moeda",
+   "rarity": "Raro",
+   "description": "Ganha na Expedição Ninja.",
+   "source": "Arena",
+   "image": "assets/images/items/8446.webp"
+  },
+  {
+   "id": "i73",
+   "name": "Pontos de Amizade",
+   "type": "Moeda",
+   "rarity": "Comum",
+   "description": "Trocados entre amigos todos os dias.",
+   "source": "Recarga",
+   "image": "assets/images/items/5060.webp"
+  },
+  {
+   "id": "i74",
+   "name": "Moeda do Mercado Negro",
+   "type": "Moeda",
+   "rarity": "Épico",
+   "description": "Usada no Mercado Negro rotativo.",
+   "source": "Guilda",
+   "image": "assets/images/items/4067.webp"
+  },
+  {
+   "id": "i75",
+   "name": "Brasão de Torneio",
+   "type": "Moeda",
+   "rarity": "Épico",
+   "description": "Recompensa do Torneio Ninja.",
+   "source": "Campanha",
+   "image": "assets/images/items/3223.webp"
+  },
+  {
+   "id": "i76",
+   "name": "Selo VIP",
+   "type": "Moeda",
+   "rarity": "Lendário",
+   "description": "Acumula experiência VIP.",
+   "source": "Campanha",
+   "image": "assets/images/items/4039.webp"
+  },
+  {
+   "id": "i77",
+   "name": "Fichas da Torre",
+   "type": "Moeda",
+   "rarity": "Raro",
+   "description": "Ganha na Torre Infinita.",
+   "source": "Recarga",
+   "image": "assets/images/items/8448.webp"
+  },
+  {
+   "id": "i78",
+   "name": "Moeda de Invocação",
+   "type": "Moeda",
+   "rarity": "Épico",
+   "description": "Troca na Loja de Invocação.",
+   "source": "Evento",
+   "image": "assets/images/items/4002.webp"
+  },
+  {
+   "id": "i79",
+   "name": "Estrela Ninja",
+   "type": "Moeda",
+   "rarity": "Raro",
+   "description": "Pontos do passe de temporada.",
+   "source": "Guilda",
+   "image": "assets/images/items/4004.webp"
+  },
+  {
+   "id": "i80",
+   "name": "Moeda Antiga",
+   "type": "Moeda",
+   "rarity": "Lendário",
+   "description": "Moeda de eventos de colecionador.",
+   "source": "Torre Infinita",
+   "image": "assets/images/items/5100.webp"
+  }
+ ],
+ "equipments": [
+  {
+   "id": "e1",
+   "set": "Susanoo",
+   "role": "DPS",
+   "icon": "fa-fire",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Susanoo",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+700"
+     },
+     "subStats": [
+      {
+       "name": "Vida %",
+       "value": "+5%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+6%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+2%"
+      }
+     ],
+     "level": 90,
+     "refine": 0,
+     "image": "assets/images/items/2199.webp"
+    },
+    {
+     "piece": "Elmo Susanoo",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2100"
+     },
+     "subStats": [
+      {
+       "name": "Ataque %",
+       "value": "+7%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+7%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+3%"
+      }
+     ],
+     "level": 80,
+     "refine": 8,
+     "image": "assets/images/items/2067.webp"
+    },
+    {
+     "piece": "Armadura Susanoo",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+480"
+     },
+     "subStats": [
+      {
+       "name": "Vida %",
+       "value": "+6%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+4%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+5%"
+      }
+     ],
+     "level": 90,
+     "refine": 10,
+     "image": "assets/images/items/2068.webp"
+    },
+    {
+     "piece": "Botas Susanoo",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+14"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+2%"
+      },
+      {
+       "name": "Resistência",
+       "value": "+6%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+6%"
+      }
+     ],
+     "level": 70,
+     "refine": 6,
+     "image": "assets/images/items/2075.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+15% de ataque",
+    "4": "Ultimate causa +30% de dano e ignora 20% da defesa"
+   }
+  },
+  {
+   "id": "e2",
+   "set": "Akatsuki",
+   "role": "Controle",
+   "icon": "fa-cloud",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Akatsuki",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+900"
+     },
+     "subStats": [
+      {
+       "name": "Ataque %",
+       "value": "+9%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+5%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+9%"
+      }
+     ],
+     "level": 70,
+     "refine": 10,
+     "image": "assets/images/items/2029.webp"
+    },
+    {
+     "piece": "Elmo Akatsuki",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+1700"
+     },
+     "subStats": [
+      {
+       "name": "Resistência",
+       "value": "+5%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+6%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+5%"
+      }
+     ],
+     "level": 70,
+     "refine": 2,
+     "image": "assets/images/items/2173.webp"
+    },
+    {
+     "piece": "Armadura Akatsuki",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+320"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+3%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+9%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+8%"
+      }
+     ],
+     "level": 100,
+     "refine": 3,
+     "image": "assets/images/items/2174.webp"
+    },
+    {
+     "piece": "Botas Akatsuki",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+14"
+     },
+     "subStats": [
+      {
+       "name": "Defesa %",
+       "value": "+4%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+2%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+3%"
+      }
+     ],
+     "level": 90,
+     "refine": 3,
+     "image": "assets/images/items/2172.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+12% de precisão de controle",
+    "4": "Controles duram 1 turno a mais (1x por batalha)"
+   }
+  },
+  {
+   "id": "e3",
+   "set": "Sannin",
+   "role": "Suporte",
+   "icon": "fa-scroll",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Sannin",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+600"
+     },
+     "subStats": [
+      {
+       "name": "Velocidade",
+       "value": "+5"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+3%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+9%"
+      }
+     ],
+     "level": 70,
+     "refine": 7,
+     "image": "assets/images/items/2116.webp"
+    },
+    {
+     "piece": "Elmo Sannin",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2500"
+     },
+     "subStats": [
+      {
+       "name": "Defesa %",
+       "value": "+9%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+4%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+9"
+      }
+     ],
+     "level": 90,
+     "refine": 4,
+     "image": "assets/images/items/2070.webp"
+    },
+    {
+     "piece": "Armadura Sannin",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+400"
+     },
+     "subStats": [
+      {
+       "name": "Resistência",
+       "value": "+5%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+6%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+9%"
+      }
+     ],
+     "level": 60,
+     "refine": 4,
+     "image": "assets/images/items/2023.webp"
+    },
+    {
+     "piece": "Botas Sannin",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+11"
+     },
+     "subStats": [
+      {
+       "name": "Resistência",
+       "value": "+3%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+4%"
+      },
+      {
+       "name": "Precisão",
+       "value": "+4%"
+      }
+     ],
+     "level": 70,
+     "refine": 6,
+     "image": "assets/images/items/2069.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+15% de cura",
+    "4": "Ao curar, concede escudo de 10% da vida"
+   }
+  },
+  {
+   "id": "e4",
+   "set": "Hokage",
+   "role": "Tank",
+   "icon": "fa-hat-wizard",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Hokage",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+600"
+     },
+     "subStats": [
+      {
+       "name": "Esquiva",
+       "value": "+8%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+7%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+9"
+      }
+     ],
+     "level": 90,
+     "refine": 0,
+     "image": "assets/images/items/2126.webp"
+    },
+    {
+     "piece": "Elmo Hokage",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2100"
+     },
+     "subStats": [
+      {
+       "name": "Vida %",
+       "value": "+2%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+8"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+9%"
+      }
+     ],
+     "level": 60,
+     "refine": 5,
+     "image": "assets/images/items/2170.webp"
+    },
+    {
+     "piece": "Armadura Hokage",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+480"
+     },
+     "subStats": [
+      {
+       "name": "Vida %",
+       "value": "+5%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+9"
+      },
+      {
+       "name": "Resistência",
+       "value": "+5%"
+      }
+     ],
+     "level": 80,
+     "refine": 6,
+     "image": "assets/images/items/2071.webp"
+    },
+    {
+     "piece": "Botas Hokage",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+15"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+8%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+4%"
+      },
+      {
+       "name": "Precisão",
+       "value": "+9%"
+      }
+     ],
+     "level": 70,
+     "refine": 9,
+     "image": "assets/images/items/2072.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+18% de vida",
+    "4": "Recebe 25% menos dano de habilidades em área"
+   }
+  },
+  {
+   "id": "e5",
+   "set": "ANBU",
+   "role": "DPS",
+   "icon": "fa-mask",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma ANBU",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+900"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+2%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+3%"
+      },
+      {
+       "name": "Resistência",
+       "value": "+8%"
+      }
+     ],
+     "level": 70,
+     "refine": 7,
+     "image": "assets/images/items/2083.webp"
+    },
+    {
+     "piece": "Elmo ANBU",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2000"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+7%"
+      },
+      {
+       "name": "Resistência",
+       "value": "+5%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+9%"
+      }
+     ],
+     "level": 80,
+     "refine": 5,
+     "image": "assets/images/items/2104701.webp"
+    },
+    {
+     "piece": "Armadura ANBU",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+560"
+     },
+     "subStats": [
+      {
+       "name": "Resistência",
+       "value": "+3%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+9%"
+      },
+      {
+       "name": "Precisão",
+       "value": "+2%"
+      }
+     ],
+     "level": 100,
+     "refine": 0,
+     "image": "assets/images/items/2074.webp"
+    },
+    {
+     "piece": "Botas ANBU",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+13"
+     },
+     "subStats": [
+      {
+       "name": "Esquiva",
+       "value": "+2%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+2%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+5%"
+      }
+     ],
+     "level": 70,
+     "refine": 0,
+     "image": "assets/images/items/2175.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+10% de crítico",
+    "4": "Críticos têm 25% de chance de agir de novo"
+   }
+  },
+  {
+   "id": "e6",
+   "set": "Sábio",
+   "role": "Híbrido",
+   "icon": "fa-leaf",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Sábio",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+900"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+9%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+3%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+5%"
+      }
+     ],
+     "level": 90,
+     "refine": 4,
+     "image": "assets/images/items/2159.webp"
+    },
+    {
+     "piece": "Elmo Sábio",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2600"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+4%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+6%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+3%"
+      }
+     ],
+     "level": 100,
+     "refine": 0,
+     "image": "assets/images/items/2167.webp"
+    },
+    {
+     "piece": "Armadura Sábio",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+480"
+     },
+     "subStats": [
+      {
+       "name": "Vida %",
+       "value": "+5%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+3"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+5%"
+      }
+     ],
+     "level": 60,
+     "refine": 4,
+     "image": "assets/images/items/2168.webp"
+    },
+    {
+     "piece": "Botas Sábio",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+9"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+8%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+7%"
+      },
+      {
+       "name": "Resistência",
+       "value": "+3%"
+      }
+     ],
+     "level": 100,
+     "refine": 10,
+     "image": "assets/images/items/2169.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+10% de ataque e defesa",
+    "4": "Recupera 15 de chakra por turno"
+   }
+  },
+  {
+   "id": "e7",
+   "set": "Raikage",
+   "role": "Tank",
+   "icon": "fa-bolt",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Raikage",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+700"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+9%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+3%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+8%"
+      }
+     ],
+     "level": 80,
+     "refine": 10,
+     "image": "assets/images/items/2198.webp"
+    },
+    {
+     "piece": "Elmo Raikage",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2900"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+6%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+9%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+9%"
+      }
+     ],
+     "level": 90,
+     "refine": 9,
+     "image": "assets/images/items/2014.webp"
+    },
+    {
+     "piece": "Armadura Raikage",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+480"
+     },
+     "subStats": [
+      {
+       "name": "Ataque %",
+       "value": "+3%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+6%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+9%"
+      }
+     ],
+     "level": 70,
+     "refine": 7,
+     "image": "assets/images/items/2017.webp"
+    },
+    {
+     "piece": "Botas Raikage",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+14"
+     },
+     "subStats": [
+      {
+       "name": "Ataque %",
+       "value": "+7%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+4%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+9%"
+      }
+     ],
+     "level": 70,
+     "refine": 5,
+     "image": "assets/images/items/2039.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+15% de defesa",
+    "4": "Contra-ataca com 80% do ataque ao ser atingido"
+   }
+  },
+  {
+   "id": "e8",
+   "set": "Samehada",
+   "role": "Híbrido",
+   "icon": "fa-fish",
+   "pieceCount": 4,
+   "pieces": [
+    {
+     "piece": "Arma Samehada",
+     "slot": "Principal",
+     "icon": "fa-khanda",
+     "mainStat": {
+      "name": "Ataque",
+      "value": "+700"
+     },
+     "subStats": [
+      {
+       "name": "Ataque %",
+       "value": "+6%"
+      },
+      {
+       "name": "Resistência",
+       "value": "+2%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+5%"
+      }
+     ],
+     "level": 60,
+     "refine": 3,
+     "image": "assets/images/items/2163.webp"
+    },
+    {
+     "piece": "Elmo Samehada",
+     "slot": "Cabeça",
+     "icon": "fa-helmet-safety",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+2800"
+     },
+     "subStats": [
+      {
+       "name": "Defesa %",
+       "value": "+9%"
+      },
+      {
+       "name": "Esquiva",
+       "value": "+9%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+9%"
+      }
+     ],
+     "level": 60,
+     "refine": 1,
+     "image": "assets/images/items/2073.webp"
+    },
+    {
+     "piece": "Armadura Samehada",
+     "slot": "Corpo",
+     "icon": "fa-shirt",
+     "mainStat": {
+      "name": "Defesa",
+      "value": "+480"
+     },
+     "subStats": [
+      {
+       "name": "Esquiva",
+       "value": "+5%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+6%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+7%"
+      }
+     ],
+     "level": 90,
+     "refine": 8,
+     "image": "assets/images/items/2123.webp"
+    },
+    {
+     "piece": "Botas Samehada",
+     "slot": "Pés",
+     "icon": "fa-shoe-prints",
+     "mainStat": {
+      "name": "Velocidade",
+      "value": "+16"
+     },
+     "subStats": [
+      {
+       "name": "Ataque %",
+       "value": "+7%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+7%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+9"
+      }
+     ],
+     "level": 80,
+     "refine": 4,
+     "image": "assets/images/items/2075.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+12% de roubo de vida",
+    "4": "Absorve 20 de chakra do alvo a cada acerto"
+   }
+  },
+  {
+   "id": "e9",
+   "set": "Rinnegan",
+   "role": "Controle",
+   "icon": "fa-eye",
+   "pieceCount": 2,
+   "pieces": [
+    {
+     "piece": "Anel Rinnegan",
+     "slot": "Acessório",
+     "icon": "fa-ring",
+     "mainStat": {
+      "name": "Dano de habilidade",
+      "value": "+6%"
+     },
+     "subStats": [
+      {
+       "name": "Esquiva",
+       "value": "+5%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+7%"
+      },
+      {
+       "name": "Ataque %",
+       "value": "+3%"
+      }
+     ],
+     "level": 100,
+     "refine": 2,
+     "image": "assets/images/items/2184.webp"
+    },
+    {
+     "piece": "Colar Rinnegan",
+     "slot": "Acessório",
+     "icon": "fa-gem",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+5%"
+     },
+     "subStats": [
+      {
+       "name": "Esquiva",
+       "value": "+6%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+3%"
+      },
+      {
+       "name": "Precisão",
+       "value": "+5%"
+      }
+     ],
+     "level": 80,
+     "refine": 3,
+     "image": "assets/images/items/8375.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+10% de dano de habilidade"
+   }
+  },
+  {
+   "id": "e10",
+   "set": "Byakugan",
+   "role": "Suporte",
+   "icon": "fa-eye-low-vision",
+   "pieceCount": 2,
+   "pieces": [
+    {
+     "piece": "Anel Byakugan",
+     "slot": "Acessório",
+     "icon": "fa-ring",
+     "mainStat": {
+      "name": "Dano de habilidade",
+      "value": "+6%"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+4%"
+      },
+      {
+       "name": "Resistência",
+       "value": "+6%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+2%"
+      }
+     ],
+     "level": 60,
+     "refine": 8,
+     "image": "assets/images/items/2186.webp"
+    },
+    {
+     "piece": "Colar Byakugan",
+     "slot": "Acessório",
+     "icon": "fa-gem",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+6%"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+2%"
+      },
+      {
+       "name": "Defesa %",
+       "value": "+6%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+9%"
+      }
+     ],
+     "level": 90,
+     "refine": 7,
+     "image": "assets/images/items/2079.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+12% de esquiva para aliados adjacentes"
+   }
+  },
+  {
+   "id": "e11",
+   "set": "Uzumaki",
+   "role": "Tank",
+   "icon": "fa-circle-notch",
+   "pieceCount": 2,
+   "pieces": [
+    {
+     "piece": "Anel Uzumaki",
+     "slot": "Acessório",
+     "icon": "fa-ring",
+     "mainStat": {
+      "name": "Dano de habilidade",
+      "value": "+6%"
+     },
+     "subStats": [
+      {
+       "name": "Precisão",
+       "value": "+9%"
+      },
+      {
+       "name": "Crítico",
+       "value": "+3%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+3"
+      }
+     ],
+     "level": 90,
+     "refine": 7,
+     "image": "assets/images/items/2190.webp"
+    },
+    {
+     "piece": "Colar Uzumaki",
+     "slot": "Acessório",
+     "icon": "fa-gem",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+4%"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+6%"
+      },
+      {
+       "name": "Precisão",
+       "value": "+3%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+5%"
+      }
+     ],
+     "level": 60,
+     "refine": 8,
+     "image": "assets/images/items/5614.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+20% de vida máxima"
+   }
+  },
+  {
+   "id": "e12",
+   "set": "Kage da Areia",
+   "role": "Controle",
+   "icon": "fa-hourglass-half",
+   "pieceCount": 2,
+   "pieces": [
+    {
+     "piece": "Anel Kage da Areia",
+     "slot": "Acessório",
+     "icon": "fa-ring",
+     "mainStat": {
+      "name": "Dano de habilidade",
+      "value": "+7%"
+     },
+     "subStats": [
+      {
+       "name": "Esquiva",
+       "value": "+9%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+6%"
+      },
+      {
+       "name": "Velocidade",
+       "value": "+8"
+      }
+     ],
+     "level": 80,
+     "refine": 9,
+     "image": "assets/images/items/2189.webp"
+    },
+    {
+     "piece": "Colar Kage da Areia",
+     "slot": "Acessório",
+     "icon": "fa-gem",
+     "mainStat": {
+      "name": "Vida",
+      "value": "+8%"
+     },
+     "subStats": [
+      {
+       "name": "Crítico",
+       "value": "+5%"
+      },
+      {
+       "name": "Dano crítico",
+       "value": "+5%"
+      },
+      {
+       "name": "Vida %",
+       "value": "+6%"
+      }
+     ],
+     "level": 60,
+     "refine": 2,
+     "image": "assets/images/items/2196.webp"
+    }
+   ],
+   "setBonus": {
+    "2": "+8% de resistência a controle"
+   }
+  }
+ ],
+ "systems": [
+  {
+   "category": "Combate",
+   "icon": "fa-khanda",
+   "items": [
+    {
+     "id": "formacao",
+     "title": "Formação",
+     "icon": "fa-chess-board",
+     "summary": "Seis espaços em duas linhas: a frente recebe mais dano, a trás causa mais dano à distância.",
+     "detail": [
+      "A linha da frente (posições 1–3) é atacada primeiro por padrão. Coloque Tanks e Híbridos resistentes ali.",
+      "Bônus de formação são ativados quando ninjas com tags em comum ficam lado a lado."
+     ]
+    },
+    {
+     "id": "chakra",
+     "title": "Sistema de Chakra",
+     "icon": "fa-fire-flame-curved",
+     "summary": "Cada ninja começa com chakra e ganha 25 por turno; a Ultimate dispara com 100.",
+     "detail": [
+      "Receber dano também gera chakra (5 por golpe). Suportes podem doar chakra para acelerar Ultimates aliadas.",
+      "Efeitos de 'Selar chakra' impedem o ganho por 1 turno — prioridade para Controles."
+     ]
+    },
+    {
+     "id": "selos",
+     "title": "Selos de mão e decomposição",
+     "icon": "fa-hands",
+     "summary": "Selos de mão desbloqueiam técnicas extras; itens repetidos podem ser decompostos.",
+     "detail": [
+      "Cada ninja tem 3 espaços de selo. Combinações certas ativam um bônus oculto.",
+      "Decompor devolve 60% dos materiais usados."
+     ]
+    },
+    {
+     "id": "elementos",
+     "title": "Elementos e vantagens",
+     "icon": "fa-yin-yang",
+     "summary": "Fogo > Vento > Raio > Terra > Água > Fogo. Vantagem concede +25% de dano.",
+     "detail": [
+      "A vantagem elemental também aumenta a chance de controle em 10%.",
+      "Ninjas Híbridos recebem só metade da desvantagem elemental."
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Progressão",
+   "icon": "fa-arrow-trend-up",
+   "items": [
+    {
+     "id": "nivel",
+     "title": "Nível, promoção e patente",
+     "icon": "fa-chevron-up",
+     "summary": "Suba nível com EXP e ouro; a cada 10 níveis é preciso promover com Pó de Promoção.",
+     "detail": [
+      "O nível máximo acompanha o nível da conta.",
+      "A patente (até Kage) libera atributos percentuais."
+     ]
+    },
+    {
+     "id": "estrelas",
+     "title": "Estrelas e evolução",
+     "icon": "fa-star",
+     "summary": "Fragmentos sobem estrelas (até 5); Cristais de Evolução levam a 6 e 7 estrelas.",
+     "detail": [
+      "Cada estrela aumenta os atributos base em ~12%.",
+      "Na 7ª estrela a Ultimate ganha um efeito adicional."
+     ]
+    },
+    {
+     "id": "talentos",
+     "title": "Talentos",
+     "icon": "fa-sitemap",
+     "summary": "Árvore de talentos por função, com pontos ganhos a cada promoção.",
+     "detail": [
+      "Os talentos podem ser reiniciados com Pergaminho de Talento.",
+      "A última linha da árvore é exclusiva de UR."
+     ]
+    },
+    {
+     "id": "regredir",
+     "title": "Regredir (recuperar o investido)",
+     "icon": "fa-rotate-left",
+     "summary": "Devolve 100% dos recursos de um ninja usando Selo de Regressão.",
+     "detail": [
+      "Fragmentos usados em estrelas voltam como fragmentos do mesmo ninja.",
+      "Não há custo em ouro."
+     ]
+    },
+    {
+     "id": "selo-amaldicoado",
+     "title": "Selo Amaldiçoado e megaevolução",
+     "icon": "fa-dragon",
+     "summary": "Disponível para ninjas selecionados: libera uma segunda forma com nova Ultimate.",
+     "detail": [
+      "Requer Essência Selada e o ninja em 6 estrelas.",
+      "A forma megaevoluída dura até o fim da batalha."
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Social",
+   "icon": "fa-user-group",
+   "items": [
+    {
+     "id": "amigos",
+     "title": "Amigos",
+     "icon": "fa-handshake",
+     "summary": "Adicione até 50 amigos e troque Pontos de Amizade todos os dias.",
+     "detail": [
+      "Você pode pegar emprestado o ninja de apoio de um amigo na campanha.",
+      "Pontos de Amizade compram fragmentos R e SR."
+     ]
+    },
+    {
+     "id": "apoio",
+     "title": "Equipe de apoio",
+     "icon": "fa-people-arrows",
+     "summary": "Ninjas fora da formação dão uma fração dos atributos à equipe principal.",
+     "detail": [
+      "São 4 espaços de apoio, liberados por nível da conta.",
+      "Apoio com o mesmo elemento rende +5% extra."
+     ]
+    },
+    {
+     "id": "chat",
+     "title": "Chat e Chat Ryzen",
+     "icon": "fa-comments",
+     "summary": "Chat mundial, de guilda e privado, e o Chat Ryzen para a comunidade fora do jogo.",
+     "detail": [
+      "Respeite as regras: links de terceiros são bloqueados.",
+      "O Chat Ryzen tem canais de dúvidas e trocas de dicas."
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Economia",
+   "icon": "fa-coins",
+   "items": [
+    {
+     "id": "invocacao",
+     "title": "Invocação de Ninjas",
+     "icon": "fa-scroll",
+     "summary": "Use Pergaminhos ou Cristais para invocar ninjas. Garantia de SSR a cada 30 invocações.",
+     "detail": [
+      "Banners limitados têm garantia de UR em 90 invocações; a contagem passa para o próximo banner do mesmo tipo.",
+      "Ninjas repetidos viram fragmentos."
+     ]
+    },
+    {
+     "id": "lojas",
+     "title": "Lojas",
+     "icon": "fa-store",
+     "summary": "Loja geral, de Honra, de Guilda, de Amizade e o Mercado Negro rotativo.",
+     "detail": [
+      "O Mercado Negro renova a cada 6 horas.",
+      "A Loja de Honra tem fragmentos UR em rotação semanal."
+     ]
+    },
+    {
+     "id": "vip",
+     "title": "VIP e passe de temporada",
+     "icon": "fa-crown",
+     "summary": "Níveis VIP dão benefícios permanentes; o passe dá recompensas por missões diárias.",
+     "detail": [
+      "O passe gratuito também rende fragmentos SSR.",
+      "VIP 3+ libera varredura rápida."
+     ]
+    }
+   ]
+  },
+  {
+   "category": "PvP",
+   "icon": "fa-trophy",
+   "items": [
+    {
+     "id": "arena",
+     "title": "Arena",
+     "icon": "fa-ranking-star",
+     "summary": "Batalhas assíncronas contra defesas de outros jogadores; temporadas de 2 semanas.",
+     "detail": [
+      "Recompensas diárias às 21h (horário de Brasília) conforme a posição.",
+      "A defesa usa sua formação salva."
+     ]
+    },
+    {
+     "id": "torneio",
+     "title": "Torneio Ninja",
+     "icon": "fa-medal",
+     "summary": "Competição semanal ao vivo em chaves de 64 jogadores.",
+     "detail": [
+      "Inscrição de segunda a quarta; lutas de quinta a domingo.",
+      "Formação e ordem podem ser trocadas entre rodadas."
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Guildas",
+   "icon": "fa-flag",
+   "items": [
+    {
+     "id": "guilda",
+     "title": "Guilda",
+     "icon": "fa-house-flag",
+     "summary": "Crie ou entre em uma guilda para doações diárias, loja e bônus de atributos.",
+     "detail": [
+      "Guildas sobem de nível com doações e liberam até 40 membros.",
+      "Membros inativos por 7 dias podem ser removidos."
+     ]
+    },
+    {
+     "id": "guerra-guildas",
+     "title": "Guerra de Guildas",
+     "icon": "fa-chess-rook",
+     "summary": "Guildas disputam territórios em batalhas de 3 dias.",
+     "detail": [
+      "Cada membro tem 3 ataques por dia.",
+      "Territórios conquistados geram Moeda de Guilda por hora."
+     ]
+    },
+    {
+     "id": "expedicao",
+     "title": "Expedição de Guilda",
+     "icon": "fa-route",
+     "summary": "Chefe cooperativo semanal: o dano de todos os membros soma.",
+     "detail": [
+      "Recompensas por marcos de dano total.",
+      "O chefe muda de elemento toda semana."
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev1",
+   "title": "Festival de Inverno",
+   "type": "Sazonal",
+   "status": "active",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "description": "Colete Fichas de Festival em missões diárias e troque por fragmentos e skins de inverno.",
+   "rewards": [
+    "Ficha de Festival ×500",
+    "Skin exclusiva",
+    "Fragmento UR ×20",
+    "Cristais ×800",
+    "Moldura de perfil"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Complete 5 missões diárias",
+     "Derrote 30 inimigos de evento",
+     "Gaste 300 de estamina"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ficha de Festival ×500"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Skin exclusiva"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×20"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×800"
+     }
+    ],
+    "tips": [
+     "Guarde estamina antes do evento começar.",
+     "Priorize os fragmentos UR na loja do evento."
+    ]
+   }
+  },
+  {
+   "id": "ev2",
+   "title": "Invocação Limitada: Itachi·Susanoo",
+   "type": "Gacha",
+   "status": "active",
+   "start": "2026-11-28",
+   "end": "2026-12-10",
+   "description": "Banner com taxa aumentada de Itachi·Susanoo e garantia em 90 invocações.",
+   "rewards": [
+    "Ninja UR limitado",
+    "Pergaminho de Invocação ×10",
+    "Fragmento UR ×30",
+    "Título exclusivo"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Faça 10 invocações no banner",
+     "Faça 50 invocações no banner",
+     "Suba o ninja do banner para 3 estrelas"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ninja UR limitado"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Pergaminho de Invocação ×10"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×30"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Título exclusivo"
+     }
+    ],
+    "tips": [
+     "Junte pergaminhos antes do banner para usar a garantia.",
+     "A garantia passa para o próximo banner limitado."
+    ]
+   }
+  },
+  {
+   "id": "ev3",
+   "title": "Arena de Elite — Temporada 7",
+   "type": "PvP",
+   "status": "active",
+   "start": "2026-11-15",
+   "end": "2026-12-15",
+   "description": "Temporada ranqueada da Arena com recompensas por divisão.",
+   "rewards": [
+    "Honra ×3.000",
+    "Brasão de Torneio ×20",
+    "Moldura de campeão",
+    "Cristais ×1.000"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído",
+     "Ter uma formação de defesa salva na Arena"
+    ],
+    "missions": [
+     "Vença 5 batalhas por dia",
+     "Alcance a divisão Ouro",
+     "Fique no top 100 no fim da temporada"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Honra ×3.000"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Brasão de Torneio ×20"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Moldura de campeão"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×1.000"
+     }
+    ],
+    "tips": [
+     "Use um Tank com provocação na defesa.",
+     "Ataque no fim da temporada para segurar a posição."
+    ]
+   }
+  },
+  {
+   "id": "ev4",
+   "title": "Login de Dezembro",
+   "type": "Login",
+   "status": "active",
+   "start": "2026-12-01",
+   "end": "2026-12-28",
+   "description": "Entre todos os dias e ganhe até 28 recompensas, incluindo um baú UR.",
+   "rewards": [
+    "Pergaminho de Invocação ×5",
+    "Baú de Fragmentos UR",
+    "Ouro ×500.000",
+    "Elixir de Estamina ×3"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Entre no jogo todos os dias",
+     "Resgate a recompensa até 23h59"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Pergaminho de Invocação ×5"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Baú de Fragmentos UR"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Ouro ×500.000"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Elixir de Estamina ×3"
+     }
+    ],
+    "tips": [
+     "Ativar lembretes evita perder um dia.",
+     "As recompensas acumulam se você perder 1 dia (resgate atrasado)."
+    ]
+   }
+  },
+  {
+   "id": "ev5",
+   "title": "Guerra de Guildas: Vale do Fim",
+   "type": "Guilda",
+   "status": "active",
+   "start": "2026-12-02",
+   "end": "2026-12-09",
+   "description": "Conquiste territórios do Vale do Fim junto com sua guilda.",
+   "rewards": [
+    "Moeda de Guilda ×2.000",
+    "Baú de Equipamento ×3",
+    "Pedra de Refino Superior ×10",
+    "Título de guilda"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído",
+     "Fazer parte de uma guilda há pelo menos 24 h"
+    ],
+    "missions": [
+     "Use seus 3 ataques diários",
+     "Conquiste 1 território",
+     "Doe 3 vezes à guilda"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Moeda de Guilda ×2.000"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Baú de Equipamento ×3"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Pedra de Refino Superior ×10"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Título de guilda"
+     }
+    ],
+    "tips": [
+     "Combinem horários no chat da guilda.",
+     "Ataquem primeiro os territórios com defesa mais fraca."
+    ]
+   }
+  },
+  {
+   "id": "ev6",
+   "title": "Natal Shinobi",
+   "type": "Sazonal",
+   "status": "upcoming",
+   "start": "2026-12-20",
+   "end": "2027-01-05",
+   "description": "Árvore de presentes coletiva: quanto mais o servidor participar, melhores as recompensas.",
+   "rewards": [
+    "Ficha de Festival ×500",
+    "Skin exclusiva",
+    "Fragmento UR ×20",
+    "Cristais ×800",
+    "Moldura de perfil"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Complete 5 missões diárias",
+     "Derrote 30 inimigos de evento",
+     "Gaste 300 de estamina"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ficha de Festival ×500"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Skin exclusiva"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×20"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×800"
+     }
+    ],
+    "tips": [
+     "Guarde estamina antes do evento começar.",
+     "Priorize os fragmentos UR na loja do evento."
+    ]
+   }
+  },
+  {
+   "id": "ev7",
+   "title": "Invocação Limitada: Madara no Auge",
+   "type": "Gacha",
+   "status": "upcoming",
+   "start": "2026-12-12",
+   "end": "2026-12-22",
+   "description": "Banner limitado de Madara no Auge com missão de fragmentos.",
+   "rewards": [
+    "Ninja UR limitado",
+    "Pergaminho de Invocação ×10",
+    "Fragmento UR ×30",
+    "Título exclusivo"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Faça 10 invocações no banner",
+     "Faça 50 invocações no banner",
+     "Suba o ninja do banner para 3 estrelas"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ninja UR limitado"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Pergaminho de Invocação ×10"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×30"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Título exclusivo"
+     }
+    ],
+    "tips": [
+     "Junte pergaminhos antes do banner para usar a garantia.",
+     "A garantia passa para o próximo banner limitado."
+    ]
+   }
+  },
+  {
+   "id": "ev8",
+   "title": "Torneio Ninja de Natal",
+   "type": "PvP",
+   "status": "upcoming",
+   "start": "2026-12-16",
+   "end": "2026-12-23",
+   "description": "Torneio especial com chaves de 64 e brasões em dobro.",
+   "rewards": [
+    "Honra ×3.000",
+    "Brasão de Torneio ×20",
+    "Moldura de campeão",
+    "Cristais ×1.000"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído",
+     "Ter uma formação de defesa salva na Arena"
+    ],
+    "missions": [
+     "Vença 5 batalhas por dia",
+     "Alcance a divisão Ouro",
+     "Fique no top 100 no fim da temporada"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Honra ×3.000"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Brasão de Torneio ×20"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Moldura de campeão"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×1.000"
+     }
+    ],
+    "tips": [
+     "Use um Tank com provocação na defesa.",
+     "Ataque no fim da temporada para segurar a posição."
+    ]
+   }
+  },
+  {
+   "id": "ev9",
+   "title": "Ano Novo Ninja",
+   "type": "Login",
+   "status": "upcoming",
+   "start": "2026-12-31",
+   "end": "2027-01-14",
+   "description": "Login de 14 dias com pergaminhos de invocação avançada.",
+   "rewards": [
+    "Pergaminho de Invocação ×5",
+    "Baú de Fragmentos UR",
+    "Ouro ×500.000",
+    "Elixir de Estamina ×3"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Entre no jogo todos os dias",
+     "Resgate a recompensa até 23h59"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Pergaminho de Invocação ×5"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Baú de Fragmentos UR"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Ouro ×500.000"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Elixir de Estamina ×3"
+     }
+    ],
+    "tips": [
+     "Ativar lembretes evita perder um dia.",
+     "As recompensas acumulam se você perder 1 dia (resgate atrasado)."
+    ]
+   }
+  },
+  {
+   "id": "ev10",
+   "title": "Desafio da Torre Infinita",
+   "type": "Desafio",
+   "status": "upcoming",
+   "start": "2027-01-08",
+   "end": "2027-01-31",
+   "description": "Suba andares da Torre com regras especiais a cada 5 andares.",
+   "rewards": [
+    "Fichas da Torre ×600",
+    "Cristal de Evolução ×2",
+    "Essência Selada",
+    "Cristais ×600"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Supere 10 andares",
+     "Supere 30 andares",
+     "Vença sem perder ninjas"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Fichas da Torre ×600"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Cristal de Evolução ×2"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Essência Selada"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×600"
+     }
+    ],
+    "tips": [
+     "Leia as regras de cada bloco de 5 andares.",
+     "Controles valem muito nos andares de chefe."
+    ]
+   }
+  },
+  {
+   "id": "ev11",
+   "title": "Halloween Ninja",
+   "type": "Sazonal",
+   "status": "ended",
+   "start": "2026-10-25",
+   "end": "2026-11-08",
+   "description": "Doces ou travessuras: derrote fantasmas e troque abóboras.",
+   "rewards": [
+    "Ficha de Festival ×500",
+    "Skin exclusiva",
+    "Fragmento UR ×20",
+    "Cristais ×800",
+    "Moldura de perfil"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Complete 5 missões diárias",
+     "Derrote 30 inimigos de evento",
+     "Gaste 300 de estamina"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ficha de Festival ×500"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Skin exclusiva"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×20"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×800"
+     }
+    ],
+    "tips": [
+     "Guarde estamina antes do evento começar.",
+     "Priorize os fragmentos UR na loja do evento."
+    ]
+   }
+  },
+  {
+   "id": "ev12",
+   "title": "Invocação Limitada: Minato",
+   "type": "Gacha",
+   "status": "ended",
+   "start": "2026-11-10",
+   "end": "2026-11-24",
+   "description": "Banner limitado de Minato·Ressurreição.",
+   "rewards": [
+    "Ninja UR limitado",
+    "Pergaminho de Invocação ×10",
+    "Fragmento UR ×30",
+    "Título exclusivo"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Faça 10 invocações no banner",
+     "Faça 50 invocações no banner",
+     "Suba o ninja do banner para 3 estrelas"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ninja UR limitado"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Pergaminho de Invocação ×10"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×30"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Título exclusivo"
+     }
+    ],
+    "tips": [
+     "Junte pergaminhos antes do banner para usar a garantia.",
+     "A garantia passa para o próximo banner limitado."
+    ]
+   }
+  },
+  {
+   "id": "ev13",
+   "title": "Expedição de Guilda: Chefe Kurama",
+   "type": "Guilda",
+   "status": "ended",
+   "start": "2026-11-01",
+   "end": "2026-11-20",
+   "description": "Chefe cooperativo da guilda com recompensas por marco de dano.",
+   "rewards": [
+    "Moeda de Guilda ×2.000",
+    "Baú de Equipamento ×3",
+    "Pedra de Refino Superior ×10",
+    "Título de guilda"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído",
+     "Fazer parte de uma guilda há pelo menos 24 h"
+    ],
+    "missions": [
+     "Use seus 3 ataques diários",
+     "Conquiste 1 território",
+     "Doe 3 vezes à guilda"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Moeda de Guilda ×2.000"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Baú de Equipamento ×3"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Pedra de Refino Superior ×10"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Título de guilda"
+     }
+    ],
+    "tips": [
+     "Combinem horários no chat da guilda.",
+     "Ataquem primeiro os territórios com defesa mais fraca."
+    ]
+   }
+  },
+  {
+   "id": "ev14",
+   "title": "Desafio do Exame Chunin",
+   "type": "Desafio",
+   "status": "ended",
+   "start": "2026-10-15",
+   "end": "2026-11-15",
+   "description": "Três fases de desafio com ninjas emprestados.",
+   "rewards": [
+    "Fichas da Torre ×600",
+    "Cristal de Evolução ×2",
+    "Essência Selada",
+    "Cristais ×600"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Supere 10 andares",
+     "Supere 30 andares",
+     "Vença sem perder ninjas"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Fichas da Torre ×600"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Cristal de Evolução ×2"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Essência Selada"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×600"
+     }
+    ],
+    "tips": [
+     "Leia as regras de cada bloco de 5 andares.",
+     "Controles valem muito nos andares de chefe."
+    ]
+   }
+  },
+  {
+   "id": "ev15",
+   "title": "Black Friday Ninja",
+   "type": "Sazonal",
+   "status": "ended",
+   "start": "2026-11-24",
+   "end": "2026-11-30",
+   "description": "Pacotes com desconto e missões de gasto de cristais.",
+   "rewards": [
+    "Ficha de Festival ×500",
+    "Skin exclusiva",
+    "Fragmento UR ×20",
+    "Cristais ×800",
+    "Moldura de perfil"
+   ],
+   "rules": {
+    "requirements": [
+     "Conta nível 25 ou superior",
+     "Campanha capítulo 5 concluído"
+    ],
+    "missions": [
+     "Complete 5 missões diárias",
+     "Derrote 30 inimigos de evento",
+     "Gaste 300 de estamina"
+    ],
+    "milestones": [
+     {
+      "goal": "Marco 1",
+      "reward": "Ficha de Festival ×500"
+     },
+     {
+      "goal": "Marco 2",
+      "reward": "Skin exclusiva"
+     },
+     {
+      "goal": "Marco 3",
+      "reward": "Fragmento UR ×20"
+     },
+     {
+      "goal": "Marco final",
+      "reward": "Cristais ×800"
+     }
+    ],
+    "tips": [
+     "Guarde estamina antes do evento começar.",
+     "Priorize os fragmentos UR na loja do evento."
+    ]
+   }
+  }
+ ],
+ "tierList": [
+  {
+   "role": "DPS",
+   "tier": "S",
+   "ninjaId": "n1",
+   "score": 90,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n1",
+   "score": 86,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "S",
+   "ninjaId": "n2",
+   "score": 95,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "A",
+   "ninjaId": "n2",
+   "score": 84,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "S",
+   "ninjaId": "n3",
+   "score": 91,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n3",
+   "score": 85,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n4",
+   "score": 96,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n4",
+   "score": 98,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n5",
+   "score": 90,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n5",
+   "score": 98,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n6",
+   "score": 89,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "S",
+   "ninjaId": "n6",
+   "score": 96,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "S",
+   "ninjaId": "n7",
+   "score": 96,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n7",
+   "score": 85,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "S",
+   "ninjaId": "n8",
+   "score": 95,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "S",
+   "ninjaId": "n8",
+   "score": 94,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n9",
+   "score": 88,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "S",
+   "ninjaId": "n9",
+   "score": 95,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "A",
+   "ninjaId": "n10",
+   "score": 84,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "S",
+   "ninjaId": "n10",
+   "score": 93,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n11",
+   "score": 96,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n11",
+   "score": 97,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "S",
+   "ninjaId": "n12",
+   "score": 91,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "S",
+   "ninjaId": "n12",
+   "score": 90,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n13",
+   "score": 83,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n13",
+   "score": 76,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n14",
+   "score": 82,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n14",
+   "score": 77,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "A",
+   "ninjaId": "n15",
+   "score": 82,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "S",
+   "ninjaId": "n15",
+   "score": 91,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n16",
+   "score": 79,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n16",
+   "score": 76,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "A",
+   "ninjaId": "n17",
+   "score": 83,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "A",
+   "ninjaId": "n17",
+   "score": 87,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "A",
+   "ninjaId": "n18",
+   "score": 81,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "A",
+   "ninjaId": "n18",
+   "score": 84,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n19",
+   "score": 87,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n19",
+   "score": 78,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "B",
+   "ninjaId": "n20",
+   "score": 79,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "A",
+   "ninjaId": "n20",
+   "score": 84,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "A",
+   "ninjaId": "n21",
+   "score": 84,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "B",
+   "ninjaId": "n21",
+   "score": 79,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n22",
+   "score": 85,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n22",
+   "score": 76,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n23",
+   "score": 88,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n23",
+   "score": 86,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "B",
+   "ninjaId": "n24",
+   "score": 79,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "A",
+   "ninjaId": "n24",
+   "score": 82,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n25",
+   "score": 79,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n25",
+   "score": 83,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n26",
+   "score": 76,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "A",
+   "ninjaId": "n26",
+   "score": 84,
+   "trend": "down",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n27",
+   "score": 81,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "A",
+   "ninjaId": "n27",
+   "score": 86,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "A",
+   "ninjaId": "n28",
+   "score": 87,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n28",
+   "score": 77,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n29",
+   "score": 73,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n29",
+   "score": 71,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "C",
+   "ninjaId": "n30",
+   "score": 68,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n30",
+   "score": 78,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "C",
+   "ninjaId": "n31",
+   "score": 65,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "B",
+   "ninjaId": "n31",
+   "score": 76,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n32",
+   "score": 74,
+   "trend": "down",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n32",
+   "score": 67,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "C",
+   "ninjaId": "n33",
+   "score": 67,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "B",
+   "ninjaId": "n33",
+   "score": 70,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "C",
+   "ninjaId": "n34",
+   "score": 66,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "C",
+   "ninjaId": "n34",
+   "score": 67,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n35",
+   "score": 78,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n35",
+   "score": 72,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n36",
+   "score": 70,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n36",
+   "score": 79,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n37",
+   "score": 75,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n37",
+   "score": 74,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n38",
+   "score": 73,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n38",
+   "score": 72,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n39",
+   "score": 71,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n39",
+   "score": 66,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "C",
+   "ninjaId": "n40",
+   "score": 66,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n40",
+   "score": 73,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "B",
+   "ninjaId": "n41",
+   "score": 70,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "B",
+   "ninjaId": "n41",
+   "score": 72,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n42",
+   "score": 70,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "B",
+   "ninjaId": "n42",
+   "score": 75,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "C",
+   "ninjaId": "n43",
+   "score": 67,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Híbrido",
+   "tier": "B",
+   "ninjaId": "n43",
+   "score": 74,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Controle",
+   "tier": "C",
+   "ninjaId": "n44",
+   "score": 65,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Controle",
+   "tier": "B",
+   "ninjaId": "n44",
+   "score": 70,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n45",
+   "score": 69,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n45",
+   "score": 60,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "C",
+   "ninjaId": "n46",
+   "score": 59,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "C",
+   "ninjaId": "n46",
+   "score": 65,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "B",
+   "ninjaId": "n47",
+   "score": 70,
+   "trend": "up",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n47",
+   "score": 59,
+   "trend": "down",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  },
+  {
+   "role": "Suporte",
+   "tier": "C",
+   "ninjaId": "n48",
+   "score": 59,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Suporte",
+   "tier": "C",
+   "ninjaId": "n48",
+   "score": 61,
+   "trend": "same",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "Tank",
+   "tier": "C",
+   "ninjaId": "n49",
+   "score": 60,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvE"
+  },
+  {
+   "role": "Tank",
+   "tier": "C",
+   "ninjaId": "n49",
+   "score": 64,
+   "trend": "up",
+   "patch": "1.1.2",
+   "mode": "PvP"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n50",
+   "score": 69,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvE"
+  },
+  {
+   "role": "DPS",
+   "tier": "C",
+   "ninjaId": "n50",
+   "score": 65,
+   "trend": "same",
+   "patch": "1.1.3",
+   "mode": "PvP"
+  }
+ ],
+ "teams": [
+  {
+   "id": "t1",
+   "name": "Time Uchiha Supremo",
+   "role": "PvE Burst",
+   "members": [
+    "n7",
+    "n1",
+    "n2",
+    "n11",
+    "n18",
+    "n14"
+   ],
+   "synergyScore": 85,
+   "tags": [
+    "Meta",
+    "Uchiha"
+   ],
+   "counter": [
+    "Esquadrão ANBU",
+    "Burst do Kyuubi"
+   ],
+   "mode": "PvE",
+   "budget": "Whale",
+   "meta": true,
+   "formationBonus": "Clã Uchiha (4): +20% de dano de Fogo e +10% de crítico."
+  },
+  {
+   "id": "t2",
+   "name": "Akatsuki Imortal",
+   "role": "PvP Sustain",
+   "members": [
+    "n20",
+    "n34",
+    "n33",
+    "n5",
+    "n19",
+    "n1"
+   ],
+   "synergyScore": 97,
+   "tags": [
+    "Meta",
+    "Akatsuki"
+   ],
+   "counter": [
+    "Fortaleza Senju",
+    "Sannin Lendários"
+   ],
+   "mode": "PvP",
+   "budget": "Whale",
+   "meta": true,
+   "formationBonus": "Akatsuki (6): revive o primeiro aliado derrotado com 30% de vida."
+  },
+  {
+   "id": "t3",
+   "name": "Sannin Lendários",
+   "role": "PvE Equilibrado",
+   "members": [
+    "n21",
+    "n13",
+    "n15",
+    "n14",
+    "n6",
+    "n25"
+   ],
+   "synergyScore": 89,
+   "tags": [
+    "Meta",
+    "Sannin"
+   ],
+   "counter": [
+    "Escola Hyuga",
+    "Burst do Kyuubi"
+   ],
+   "mode": "PvE",
+   "budget": "Whale",
+   "meta": true,
+   "formationBonus": "Sannin (3): +15% de cura e +10% de ataque."
+  },
+  {
+   "id": "t4",
+   "name": "Fortaleza Senju",
+   "role": "PvP Defesa",
+   "members": [
+    "n8",
+    "n41",
+    "n24",
+    "n14",
+    "n27",
+    "n38"
+   ],
+   "synergyScore": 75,
+   "tags": [
+    "Defesa",
+    "Senju"
+   ],
+   "counter": [
+    "Controle Total",
+    "Sannin Lendários"
+   ],
+   "mode": "PvP",
+   "budget": "Whale",
+   "meta": false,
+   "formationBonus": "Senju (3): +20% de vida para a linha da frente."
+  },
+  {
+   "id": "t5",
+   "name": "Tempestade de Raio",
+   "role": "PvE Burst",
+   "members": [
+    "n17",
+    "n9",
+    "n10",
+    "n3",
+    "n32",
+    "n22"
+   ],
+   "synergyScore": 84,
+   "tags": [
+    "Meta",
+    "Raio"
+   ],
+   "counter": [
+    "Fortaleza Senju",
+    "Sannin Lendários"
+   ],
+   "mode": "PvE",
+   "budget": "Whale",
+   "meta": true,
+   "formationBonus": "Elemento Raio (4): +12% de velocidade."
+  },
+  {
+   "id": "t6",
+   "name": "Escola Hyuga",
+   "role": "PvP Controle",
+   "members": [
+    "n34",
+    "n37",
+    "n42",
+    "n38",
+    "n36",
+    "n40"
+   ],
+   "synergyScore": 76,
+   "tags": [
+    "F2P Friendly",
+    "Controle"
+   ],
+   "counter": [
+    "Time 7 Clássico",
+    "Burst do Kyuubi"
+   ],
+   "mode": "PvP",
+   "budget": "F2P",
+   "meta": false,
+   "formationBonus": "Byakugan (2): +10% de esquiva para a equipe."
+  },
+  {
+   "id": "t7",
+   "name": "Burst do Kyuubi",
+   "role": "PvE Burst",
+   "members": [
+    "n12",
+    "n6",
+    "n43",
+    "n28",
+    "n22",
+    "n13"
+   ],
+   "synergyScore": 82,
+   "tags": [
+    "Meta",
+    "Uzumaki"
+   ],
+   "counter": [
+    "Time 7 Clássico",
+    "Iniciante da Folha"
+   ],
+   "mode": "PvE",
+   "budget": "Whale",
+   "meta": true,
+   "formationBonus": "Uzumaki (3): +25 de chakra inicial."
+  },
+  {
+   "id": "t8",
+   "name": "Controle Total",
+   "role": "PvP Controle",
+   "members": [
+    "n21",
+    "n4",
+    "n5",
+    "n26",
+    "n18",
+    "n19"
+   ],
+   "synergyScore": 81,
+   "tags": [
+    "Meta",
+    "Controle"
+   ],
+   "counter": [
+    "Tempestade de Raio",
+    "Sannin Lendários"
+   ],
+   "mode": "PvP",
+   "budget": "Whale",
+   "meta": true,
+   "formationBonus": "Kage (2): +15% de resistência a controle."
+  },
+  {
+   "id": "t9",
+   "name": "Muralha de Terra",
+   "role": "PvE Sustain",
+   "members": [
+    "n49",
+    "n41",
+    "n35",
+    "n47",
+    "n26",
+    "n48"
+   ],
+   "synergyScore": 69,
+   "tags": [
+    "F2P Friendly",
+    "Terra"
+   ],
+   "counter": [
+    "Tempestade de Raio",
+    "Controle Total"
+   ],
+   "mode": "PvE",
+   "budget": "F2P",
+   "meta": false,
+   "formationBonus": "Elemento Terra (4): escudo de 10% da vida no início."
+  },
+  {
+   "id": "t10",
+   "name": "Time 7 Clássico",
+   "role": "PvE Equilibrado",
+   "members": [
+    "n29",
+    "n32",
+    "n22",
+    "n46",
+    "n41",
+    "n43"
+   ],
+   "synergyScore": 77,
+   "tags": [
+    "F2P Friendly",
+    "Time 7"
+   ],
+   "counter": [
+    "Tempestade de Raio",
+    "Escola Hyuga"
+   ],
+   "mode": "PvE",
+   "budget": "F2P",
+   "meta": false,
+   "formationBonus": "Time 7 (3): +10% de ataque e +10% de defesa."
+  },
+  {
+   "id": "t11",
+   "name": "Esquadrão ANBU",
+   "role": "PvP Burst",
+   "members": [
+    "n41",
+    "n30",
+    "n29",
+    "n46",
+    "n39",
+    "n42"
+   ],
+   "synergyScore": 92,
+   "tags": [
+    "F2P Friendly",
+    "Meta",
+    "ANBU"
+   ],
+   "counter": [
+    "Akatsuki Imortal",
+    "Controle Total"
+   ],
+   "mode": "PvP",
+   "budget": "F2P",
+   "meta": true,
+   "formationBonus": "ANBU (3): +15% de crítico na primeira rodada."
+  },
+  {
+   "id": "t12",
+   "name": "Iniciante da Folha",
+   "role": "PvE Campanha",
+   "members": [
+    "n49",
+    "n45",
+    "n50",
+    "n47",
+    "n48",
+    "n37"
+   ],
+   "synergyScore": 69,
+   "tags": [
+    "F2P Friendly",
+    "Iniciante"
+   ],
+   "counter": [
+    "Akatsuki Imortal",
+    "Sannin Lendários"
+   ],
+   "mode": "PvE",
+   "budget": "F2P",
+   "meta": false,
+   "formationBonus": "Folha (5): +8% de todos os atributos."
+  }
+ ],
+ "faqs": [
+  {
+   "id": "f1",
+   "category": "Iniciante",
+   "q": "Como rerollar a conta?",
+   "a": "Na tela inicial, toque em Configurações › Conta › Trocar servidor e crie um personagem novo. As primeiras 30 invocações do tutorial têm garantia de um SSR."
+  },
+  {
+   "id": "f2",
+   "category": "Iniciante",
+   "q": "Qual é o melhor ninja para começar?",
+   "a": "Ninjas SSR de função Suporte, como Jiraiya·Sábio ou Tsunade·Hokage, deixam a campanha muito mais fácil e continuam úteis no fim do jogo."
+  },
+  {
+   "id": "f3",
+   "category": "Iniciante",
+   "q": "Como conseguir mais estamina?",
+   "a": "Coma Ramen Ichiraku três vezes por dia, resgate o almoço e o jantar no login e compre Poções de Chakra na loja da guilda."
+  },
+  {
+   "id": "f4",
+   "category": "Iniciante",
+   "q": "Vale a pena gastar cristais logo no início?",
+   "a": "Guarde para banners limitados. Gaste só em estamina dobrada nos primeiros 7 dias, quando a EXP é maior."
+  },
+  {
+   "id": "f5",
+   "category": "Iniciante",
+   "q": "O que fazer todos os dias?",
+   "a": "Missões diárias, 5 lutas de Arena, Masmorras de Recursos, doação à guilda e troca de Pontos de Amizade."
+  },
+  {
+   "id": "f6",
+   "category": "Ninjas",
+   "q": "Como subir as estrelas de um ninja?",
+   "a": "Junte fragmentos do mesmo ninja (Missões de Elite, lojas e eventos). Da 6ª estrela em diante também é preciso Cristal de Evolução."
+  },
+  {
+   "id": "f7",
+   "category": "Ninjas",
+   "q": "Posso trocar a função de um ninja?",
+   "a": "Não. A função é fixa, mas os talentos e os selos de mão permitem adaptar o estilo."
+  },
+  {
+   "id": "f8",
+   "category": "Ninjas",
+   "q": "Quem colocar na linha da frente?",
+   "a": "Tanks e Híbridos com muita vida. A linha da frente recebe a maior parte dos ataques normais."
+  },
+  {
+   "id": "f9",
+   "category": "Ninjas",
+   "q": "O que é a megaevolução?",
+   "a": "Uma segunda forma liberada pelo Selo Amaldiçoado em ninjas selecionados; troca a Ultimate por uma versão mais forte."
+  },
+  {
+   "id": "f10",
+   "category": "Ninjas",
+   "q": "Regredir um ninja perde alguma coisa?",
+   "a": "Não. O Selo de Regressão devolve 100% dos recursos, inclusive fragmentos."
+  },
+  {
+   "id": "f11",
+   "category": "Itens",
+   "q": "Onde consigo Pedra de Refino?",
+   "a": "Nas Masmorras de Recursos (sábado e domingo rendem o dobro) e na Loja de Guilda."
+  },
+  {
+   "id": "f12",
+   "category": "Itens",
+   "q": "Para que serve o Pó de Promoção?",
+   "a": "Para promover ninjas a cada 10 níveis e para subir a patente."
+  },
+  {
+   "id": "f13",
+   "category": "Itens",
+   "q": "Itens expiram?",
+   "a": "Só itens de evento, como Fichas de Festival, que somem uma semana depois do fim do evento."
+  },
+  {
+   "id": "f14",
+   "category": "Itens",
+   "q": "Como usar um Baú de Fragmentos?",
+   "a": "Abra pela Mochila e escolha o ninja; os fragmentos vão direto para o ninja escolhido."
+  },
+  {
+   "id": "f15",
+   "category": "Itens",
+   "q": "Vale decompor equipamentos?",
+   "a": "Sim, os de qualidade Comum e Raro. A decomposição devolve 60% dos materiais."
+  },
+  {
+   "id": "f16",
+   "category": "Eventos",
+   "q": "Com que frequência há banners limitados?",
+   "a": "Em média a cada duas semanas, alternando ninjas UR novos e reprises."
+  },
+  {
+   "id": "f17",
+   "category": "Eventos",
+   "q": "A garantia do banner passa para o próximo?",
+   "a": "Sim, para o próximo banner limitado do mesmo tipo."
+  },
+  {
+   "id": "f18",
+   "category": "Eventos",
+   "q": "Perdi um dia do evento de login, e agora?",
+   "a": "As recompensas ficam disponíveis até o fim do evento. Você pode resgatar atrasado."
+  },
+  {
+   "id": "f19",
+   "category": "Eventos",
+   "q": "Como funcionam os marcos de evento?",
+   "a": "Cada missão concluída soma pontos. Ao atingir um marco, a recompensa fica disponível no painel do evento."
+  },
+  {
+   "id": "f20",
+   "category": "Eventos",
+   "q": "Onde vejo os próximos eventos?",
+   "a": "Na página Calendário desta wiki e na aba Eventos › Próximos."
+  },
+  {
+   "id": "f21",
+   "category": "Técnico",
+   "q": "Qual APK devo baixar, 32 ou 64 bits?",
+   "a": "Quase todos os celulares de 2017 para cá são 64 bits. Na dúvida, use um app como CPU-Z ou instale o de 32 bits, que roda em todos."
+  },
+  {
+   "id": "f22",
+   "category": "Técnico",
+   "q": "O jogo trava na tela de carregamento.",
+   "a": "Limpe o cache do app, confira se há 2 GB livres e troque entre Wi-Fi e dados móveis."
+  },
+  {
+   "id": "f23",
+   "category": "Técnico",
+   "q": "Como atualizar sem perder o progresso?",
+   "a": "Instale o APK novo por cima do antigo. O progresso fica salvo no servidor."
+  },
+  {
+   "id": "f24",
+   "category": "Técnico",
+   "q": "O jogo funciona em emulador?",
+   "a": "Sim, em emuladores com Android 9+. Ative a virtualização na BIOS para melhor desempenho."
+  },
+  {
+   "id": "f25",
+   "category": "Técnico",
+   "q": "Como reduzir o consumo de bateria?",
+   "a": "Em Configurações › Gráficos, escolha qualidade baixa e limite o FPS a 30."
+  },
+  {
+   "id": "f26",
+   "category": "Conta",
+   "q": "Como vincular minha conta?",
+   "a": "Configurações › Conta › Vincular. Use e-mail ou Facebook para não perder a conta ao trocar de aparelho."
+  },
+  {
+   "id": "f27",
+   "category": "Conta",
+   "q": "Esqueci a senha, e agora?",
+   "a": "Use 'Esqueci a senha' na tela de login. Se não receber o e-mail, abra um ticket no Discord."
+  },
+  {
+   "id": "f28",
+   "category": "Conta",
+   "q": "Posso transferir a conta entre servidores?",
+   "a": "Não é possível transferir; cada servidor tem um personagem separado."
+  },
+  {
+   "id": "f29",
+   "category": "Conta",
+   "q": "Como excluir a conta?",
+   "a": "Peça pelo Messenger oficial ou pelo Discord. A exclusão é definitiva após 15 dias."
+  },
+  {
+   "id": "f30",
+   "category": "Conta",
+   "q": "Minha compra não chegou.",
+   "a": "Aguarde 10 minutos e reinicie o jogo. Se continuar, envie o comprovante pelo Messenger ou Discord."
+  }
+ ],
+ "links": {
+  "apk32": {
+   "label": "Ninja Revolution · 32 bits",
+   "url": "https://ninjarevolution.ryzengames.com/NinjaRevolution-1.1.3-32bits.apk",
+   "version": "1.1.3",
+   "size": "≈ 98 MB",
+   "arch": "armeabi-v7a",
+   "note": "Para aparelhos antigos ou quando o de 64 bits não instala."
+  },
+  "apk64": {
+   "label": "Ninja Revolution · 64 bits",
+   "url": "https://ninjarevolution.ryzengames.com/NinjaRevolution64-1.1.3-64bits.apk",
+   "version": "1.1.3",
+   "size": "≈ 112 MB",
+   "arch": "arm64-v8a",
+   "note": "Recomendado para a maioria dos celulares atuais."
+  },
+  "official": {
+   "label": "Site oficial",
+   "url": "https://ninjarevolution.ryzengames.com/",
+   "description": "Notícias, downloads e recarga oficial."
+  },
+  "discord": {
+   "label": "Discord",
+   "url": "https://discord.gg/THx8QpXSWb",
+   "description": "Comunidade, suporte e avisos de manutenção."
+  },
+  "chat": {
+   "label": "Chat Ryzen",
+   "url": "https://chat.ryzengames.com/join/ninja-revolution",
+   "description": "Chat da comunidade Ryzen Games."
+  },
+  "facebook": {
+   "label": "Facebook",
+   "url": "https://www.facebook.com/profile.php?id=61594821365489",
+   "description": "Página oficial com eventos e sorteios."
+  },
+  "messenger": {
+   "label": "Messenger (assistente)",
+   "url": "https://m.me/61594821365489",
+   "description": "Tire dúvidas com o assistente oficial."
+  }
+ },
+ "changelog": [
+  {
+   "version": "1.1.3",
+   "date": "2026-11-28",
+   "changes": [
+    "Novo ninja UR: Indra·Olho de Fada",
+    "Festival de Inverno e Natal Shinobi",
+    "Correção de travamento na Arena em aparelhos 32 bits"
+   ]
+  },
+  {
+   "version": "1.1.2",
+   "date": "2026-10-30",
+   "changes": [
+    "Torre Infinita com 30 novos andares",
+    "Rebalanceamento de Controles no PvP",
+    "Interface da Loja de Honra renovada"
+   ]
+  },
+  {
+   "version": "1.1.1",
+   "date": "2026-09-25",
+   "changes": [
+    "Sistema de Regressão gratuito",
+    "Megaevolução para Sasuke e Naruto",
+    "Melhorias de desempenho no carregamento"
+   ]
+  },
+  {
+   "version": "1.1.0",
+   "date": "2026-08-20",
+   "changes": [
+    "Guerra de Guildas",
+    "Equipe de apoio com 4 espaços"
+   ]
+  },
+  {
+   "version": "1.0.5",
+   "date": "2026-07-15",
+   "changes": [
+    "Selos de mão e decomposição",
+    "Novos sets: Rinnegan e Byakugan"
+   ]
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-06-01",
+   "changes": [
+    "Lançamento oficial"
+   ]
+  }
+ ]
+}

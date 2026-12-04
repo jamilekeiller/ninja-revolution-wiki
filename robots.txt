@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://45.40.99.65/sitemap.xml
